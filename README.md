@@ -2,7 +2,7 @@
 
 > **In one line:** The data model, REST API and architecture for a notes service built to serve **1,000,000 daily users**, plus a working JavaScript client that creates, lists and deletes notes through a REST API.
 
-![QuickNotes screenshot](docs/screenshot.png)
+![QuickNotes screenshot](docs/screenshot.png) 
 <!-- Take a screenshot of the running app (list of notes + form) and save it as docs/screenshot.png -->
 
 ## What this project shows
