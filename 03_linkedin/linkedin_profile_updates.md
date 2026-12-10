@@ -14,17 +14,25 @@ In my capstone I analysed 1.07 million retail transactions to answer a stakehold
 
 What I bring: careful data cleaning, clear SQL, honest statistics, and communication a non-technical manager can follow.
 
-Tools: Python (pandas, NumPy, SciPy, Matplotlib) · SQL · Looker Studio · Excel · Git/GitHub
+I have also analysed student-performance data to find who is at risk and why, built a one-page board report and dashboard for a retailer, and designed the database and API for a notes service built for 1M daily users.
+
+Tools: Python (pandas, NumPy, SciPy, Matplotlib) · SQL (SQLite, PostgreSQL) · Looker Studio · Excel · Git/GitHub
 
 Open to junior data analyst roles. Portfolio: github.com/Chala-prog
 
 ## 3. Featured section (add these 3 items)
 1. Capstone repo: https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma
-2. Dashboard: https://datastudio.google.com/s/kVu4JE7gFjY
-3. The LinkedIn post (once published)
+2. Capstone dashboard: https://datastudio.google.com/s/kVu4JE7gFjY
+3. Student EDA & Board Report: https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report
+4. Duka Electronics dashboard (A4): https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd
+5. QuickNotes System Design: https://github.com/Chala-prog/quicknotes-system-design
+6. The LinkedIn post (once published)
 
 ## 4. Projects / Experience entry
-**Retail & E-commerce Performance Capstone** (Power Learn Project) - paste the first three CV bullets. Add skills: Python, SQL, pandas, Data Analysis, Data Visualization, Looker Studio, Microsoft Excel, Statistics.
+Add three entries under Projects (Add profile section > Recommended > Add projects), pasting the CV bullets for each:
+1. **Retail & E-commerce Performance Capstone** (Power Learn Project) - the three compact capstone bullets. Skills: Python, SQL, pandas, Data Analysis, Looker Studio, Statistics.
+2. **Student EDA & Board Report** - the two A4 bullets. Skills: Exploratory Data Analysis, Data Storytelling, Data Visualization, Hypothesis Testing.
+3. **QuickNotes System Design** - the QuickNotes bullet. Skills: PostgreSQL, Database Design, REST APIs, JavaScript.
 
 ## 5. Skills (pin top 3: Python, SQL, Data Analysis)
 Python · SQL · pandas · Data Analysis · Data Visualization · Microsoft Excel · Looker Studio · Statistics · Data Cleaning · Git

@@ -24,12 +24,11 @@ Open each repository on GitHub and tick every box. Use `assignment_readme_templa
 - Website: `https://datastudio.google.com/s/kVu4JE7gFjY`
 - Topics: `data-analytics` `python` `sql` `pandas` `rfm-analysis` `customer-segmentation` `looker-studio` `sqlite`
 
-## B. Choose and pin the three repositories (limit is 6; pin exactly 3)
-1. Go to https://github.com/Chala-prog and click **Customize your pins** (right of "Pinned").
-2. Tick: **the capstone** + **your two best assignment repos**.
-3. Drag to order: capstone first.
+## B. Pinned repositories (decided)
+**Pinned:** (1) capstone, (2) `plp-da-a4-student-eda-and-board-report`, (3) `quicknotes-system-design`. Order them in that sequence. See `pinned_repos_review.md` for the fixes each repo still needs, and `quicknotes_README_improved.md` for a drop-in README.
 
-**How to pick the two best assignment repos** - score each A1-A5 out of 5 and pick the top two:
+### How the choice was scored (use for any future swap)
+To change pins: https://github.com/Chala-prog > **Customize your pins** > tick up to 6 > drag to order. Score each candidate out of 5:
 | Criterion | Question |
 |---|---|
 | Shows different skills from the capstone | e.g. pure SQL, or visualisation, or statistics, rather than a second RFM project |
