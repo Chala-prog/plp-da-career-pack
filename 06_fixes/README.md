@@ -4,8 +4,8 @@ These files are copied into your repos by one script, so you do not have to edit
 
 | Repo | Fix |
 |---|---|
-| `plp-capstone-retail-and-E-commerce-performance-chala-wakshuma` | add `.gitignore` (stops raw data and `.salt` being committed); delete stale files from earlier versions |
-| `plp-da-a4-student-eda-and-board-report` | add `.gitignore`; delete `check_repo (1).py`; add the live dashboard link to the README |
+| `plp-capstone-retail-and-E-commerce-performance-chala-wakshuma` | `.gitignore` is now on GitHub; check/remove stale files from earlier versions if still present |
+| `plp-da-a4-student-eda-and-board-report` | `.gitignore` is now on GitHub; remaining planned fixes: delete `check_repo (1).py` and add the live dashboard link to the README |
 | `quicknotes-system-design` | replace README (results first, working "how to run", design decisions); optional screenshot |
 | `Chala-prog` (profile repo) | profile README (**create the repo on GitHub first**: https://github.com/new, name exactly `Chala-prog`, Public, tick "Add a README") |
 
