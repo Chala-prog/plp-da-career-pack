@@ -19,10 +19,10 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | **Be trusted with data** | Six-dimension audit and a cleaning log where every raw row is accounted for; privacy statement; honest limitations; a mistake I caught and corrected |
 | **Explain it simply** | [90-second plain-language walkthrough](04_interview/hiring_manager_lens.md), two-page executive summary, one-page board report, and a [number-to-code map](04_interview/number_to_code_map.md) showing the file behind every CV figure |
 
-## Status board (verified on GitHub, 10 Dec 2026)
+## Status board (verified on GitHub, 11 Dec 2026)
 | Task | Status | Where |
 |---|---|---|
-| 1. Portfolio: READMEs, pins | Capstone and A4 READMEs strong; QuickNotes README, profile repo and `.gitignore` files **ready to apply with one script** | [`06_fixes/`](06_fixes), [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md) |
+| 1. Portfolio: READMEs, pins | Capstone and A4 `.gitignore` files added; QuickNotes README and profile repo remain pending | [`06_fixes/`](06_fixes), [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md) |
 | 2. CV projects section | Done | [`02_cv/`](02_cv) |
 | 3. LinkedIn headline and post | Text ready; **proof to add** (screenshots and post link) | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md) |
 | 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
