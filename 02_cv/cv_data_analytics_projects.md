@@ -16,7 +16,7 @@ Paste the Word version (`cv_data_analytics_projects.docx`, the compact one-page 
 - Built a one-page, phone-friendly board report and Looker Studio dashboard from **1,000** sales orders (**KES 71.8M**), showing Q2 revenue flat (**-0.3%**), **85%** of revenue from two products, and Mombasa and Nakuru down about a quarter (**KES 3.9M**).
 
 **QuickNotes System Design & API Integration** | PostgreSQL, SQL, REST, JavaScript | github.com/Chala-prog/quicknotes-system-design
-- Designed a normalised PostgreSQL schema (4 tables, 1:N and N:M relations, partial and full-text indexes), a 6-endpoint REST API specification and a capacity model (about **231** average / **462** peak read QPS, **8 GB/day**) for a notes service targeting **1M** daily users; built a JavaScript client performing GET, POST and DELETE requests with loading, error and empty states.
+- Designed a normalised PostgreSQL schema (4 tables, 1:N and N:M relations with foreign keys and a composite index), an 8-endpoint REST API specification (bearer-token authentication, pagination, error codes, 100 requests/minute limit) and a load estimate (about 40 average / 200 peak reads per second, 180 GB/year) for a notes service for 1M users (200,000 daily active); built a JavaScript client performing GET, POST and DELETE requests with loading, error and empty states.
 
 ## Extended capstone bullets (use if space allows)
 - Built a Looker Studio dashboard (6 KPI scorecards, trend, 3 breakdowns, filters) and a filterable Excel summary for a non-technical stakeholder; **pseudonymised** customer IDs (salted HMAC-SHA256) and suppressed small groups to protect privacy.

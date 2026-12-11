@@ -9,7 +9,7 @@ A job-search toolkit that turns six weeks of data-analytics work into evidence e
 |---|---|---|
 | 1 | [Retail & E-commerce Performance capstone](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma) | 1.07M transactions; 25% of customers = 70% of spend; 344 lapsed high-value customers |
 | 2 | [Student EDA & Board Report (A4)](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report) | 1,200 students; study hours r = 0.70; one-page board report; Looker Studio dashboard |
-| 3 | [QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design) | PostgreSQL schema, REST API spec and capacity model for 1M daily users |
+| 3 | [QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design) | PostgreSQL schema, REST API spec and load estimate for 1M users |
 
 ## What hiring managers look for, and where to find the evidence
 A senior analyst reviewing junior candidates looks for three things: **frame the problem, be trusted with data, explain it simply.** Tools change; these habits last.
@@ -22,11 +22,11 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 ## Status board (verified on GitHub, 11 Dec 2026)
 | Task | Status | Where |
 |---|---|---|
-| 1. Portfolio: READMEs, pins | Capstone and A4 `.gitignore` files added; QuickNotes README and profile repo remain pending | [`06_fixes/`](06_fixes), [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md) |
-| 2. CV projects section | Done | [`02_cv/`](02_cv) |
+| 1. Portfolio: READMEs, pins | `.gitignore` added to capstone and A4; QuickNotes README rewritten; **left:** stale files, A4 duplicate and dashboard link, QuickNotes design block, profile repo: one script does all | [`06_fixes/`](06_fixes), [`01_portfolio/pinned_repos_review.md`](01_portfolio/pinned_repos_review.md) |
+| 2. CV projects section | Done (QuickNotes bullet updated to match the current docs) | [`02_cv/`](02_cv) |
 | 3. LinkedIn headline and post | Text ready; **proof to add** (screenshots and post link) | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md) |
 | 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
-| 5. Mock interview | Plan, question sheet, rubric and live notes sheet ready; **reflection to complete after the interview** | [`05_mock_interview/`](05_mock_interview) |
+| 5. Mock interview | Plan, question sheet, rubric and live notes ready; **reflection to complete after the interview** | [`05_mock_interview/`](05_mock_interview) |
 
 ## What is in this repository
 | Task | Folder / file | What it contains |
@@ -38,7 +38,7 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | 5. Mock interview | [`05_mock_interview/`](05_mock_interview) | 20-minute plan, interviewer question sheet, scoring rubric, reflection template |
 
 ## Your action list (things only you can do)
-0. [ ] Run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh`, then `bash 06_fixes/apply_fixes.sh` (fixes the other four repos).
+0. [ ] Create the profile repo `Chala-prog/Chala-prog` on GitHub, then run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh` and `bash 06_fixes/apply_fixes.sh` (fixes the other repos and tidies this one).
 1. [ ] Apply the fixes in `01_portfolio/pinned_repos_review.md` (A4: 4 small fixes; QuickNotes: replace README). Fill each repo's "About" box.
 2. [x] Pins chosen: capstone, A4, QuickNotes (order them in that sequence).
 3. [ ] Create the profile repo `Chala-prog/Chala-prog` and paste `01_portfolio/github_profile_README.md`.
@@ -53,7 +53,7 @@ Every number about the capstone, A4 and QuickNotes comes from the repositories t
 ## Repository structure
 ```
 README.md
-01_portfolio/    portfolio_checklist.md, pinned_repos_review.md, quicknotes_README_improved.md, assignment_readme_template.md, github_profile_README.md
+01_portfolio/    portfolio_checklist.md, pinned_repos_review.md, assignment_readme_template.md, github_profile_README.md
 02_cv/           cv_data_analytics_projects.docx / .md
 03_linkedin/     linkedin_profile_updates.md, linkedin_post_capstone.md, linkedin_evidence.md, capstone_chart_linkedin.png, evidence/
 04_interview/    README.md (answers at a glance), technical_answers.md, hiring_manager_lens.md, number_to_code_map.md, behavioural_star_answers.md, sql_examples.sql

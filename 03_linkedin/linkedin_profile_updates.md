@@ -14,7 +14,7 @@ In my capstone I analysed 1.07 million retail transactions to answer a stakehold
 
 What I bring: careful data cleaning, clear SQL, honest statistics, and communication a non-technical manager can follow.
 
-I have also analysed student-performance data to find who is at risk and why, built a one-page board report and dashboard for a retailer, and designed the database and API for a notes service built for 1M daily users.
+I have also analysed student-performance data to find who is at risk and why, built a one-page board report and dashboard for a retailer, and designed the database and API for a notes service built for 1M users.
 
 Tools: Python (pandas, NumPy, SciPy, Matplotlib) · SQL (SQLite, PostgreSQL) · Looker Studio · Excel · Git/GitHub
 

@@ -1,24 +1,22 @@
-# 06_fixes: ready-to-apply fixes for your other repositories
+# 06_fixes: apply the remaining fixes to your other repositories
 
-These files are copied into your repos by one script, so you do not have to edit each by hand.
+Already done by you (verified 11 Dec 2026): `.gitignore` in the capstone and A4; QuickNotes README rewritten. This script does what is **still** open and never overwrites your own text.
 
-| Repo | Fix |
+| Repo | What the script does |
 |---|---|
-| `plp-capstone-retail-and-E-commerce-performance-chala-wakshuma` | `.gitignore` is now on GitHub; check/remove stale files from earlier versions if still present |
-| `plp-da-a4-student-eda-and-board-report` | `.gitignore` is now on GitHub; remaining planned fixes: delete `check_repo (1).py` and add the live dashboard link to the README |
-| `quicknotes-system-design` | replace README (results first, working "how to run", design decisions); optional screenshot |
-| `Chala-prog` (profile repo) | profile README (**create the repo on GitHub first**: https://github.com/new, name exactly `Chala-prog`, Public, tick "Add a README") |
+| `plp-capstone-retail-and-E-commerce-performance-chala-wakshuma` | deletes stale files from earlier versions (`presentation/`, `SYNC_TO_GITHUB.txt`, old `docs/06_*`, etc.) |
+| `plp-da-a4-student-eda-and-board-report` | deletes `check_repo (1).py`; adds the live dashboard link under the intro |
+| `quicknotes-system-design` | deletes the three root duplicates of `docs/*.md`; inserts a "Design at a glance" block (numbers checked against your docs) before the first section |
+| `Chala-prog` (profile) | pastes the profile README, **if the repo exists** (create it first: https://github.com/new, name exactly `Chala-prog`, Public, tick "Add a README") |
+| `plp-da-career-pack` (this repo) | deletes the duplicate copies of five files at the repo root and the superseded QuickNotes draft |
 
 ## Run
 ```bash
 gh auth login                                  # once (or use a personal access token)
-DRY_RUN=1 bash 06_fixes/apply_fixes.sh         # 1) check what would change (nothing is pushed)
+DRY_RUN=1 bash 06_fixes/apply_fixes.sh         # 1) preview: commits locally, pushes nothing
 bash 06_fixes/apply_fixes.sh                   # 2) apply and push
 ```
-Windows: run in **Git Bash**. Afterwards open each repo in a private window and tick the Status board in `01_portfolio/portfolio_checklist.md`.
-
-## Still manual (the script cannot do these)
-- Take a screenshot of QuickNotes running and save it in that repo as `docs/screenshot.png`, then re-run the script.
-- Re-run the two A4 notebooks so their outputs are saved: `jupyter nbconvert --to notebook --execute --inplace student_eda.ipynb board_report.ipynb`.
-- Add each repo's About description and topics (see `01_portfolio/pinned_repos_review.md`).
-- Pin the three repos on your profile and check them in a private window.
+## Still manual
+- Optional screenshot of QuickNotes running, saved in that repo as `docs/screenshot.png` (re-run the script to link it).
+- Re-run the two A4 notebooks so outputs are saved: `jupyter nbconvert --to notebook --execute --inplace student_eda.ipynb board_report.ipynb`.
+- Repo About boxes and topics; pins; check everything in a private window.

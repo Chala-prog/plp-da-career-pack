@@ -1,18 +1,19 @@
 # Portfolio checklist
 
-## Status board (verified by reading GitHub on 11 Dec 2026)
-| Item | Status on GitHub | What to do | Ready-to-use fix |
+## Status board (re-checked on GitHub, 11 Dec 2026)
+| Item | Status | What is left | Fix |
 |---|---|---|---|
-| Profile repo `Chala-prog/Chala-prog` (profile README) | **Not found** | Create the repo on GitHub (public, tick "Add a README"), then paste the file | `06_fixes/Chala-prog/README.md` |
-| QuickNotes README | **Old README still live** (last commit 7 Oct); improved version exists only in this pack | Replace the repo README; add `docs/screenshot.png` | `06_fixes/quicknotes-system-design/README.md` |
-| A4 `.gitignore` | **Added on GitHub (11 Dec)** | Other A4 cleanup and README updates from the review still need verification | `06_fixes/plp-da-a4-student-eda-and-board-report/` |
-| Capstone `.gitignore` | **Added on GitHub (11 Dec)**; stale-file cleanup from the earlier review is not confirmed | Check whether any stale files remain and remove only if present | `06_fixes/plp-capstone.../` |
-| Pins (capstone, A4, QuickNotes) | Chosen; pinned state cannot be checked from outside GitHub | Verify in a private window | n/a |
-| LinkedIn headline and post | Cannot be verified from GitHub | Do it, add proof | `03_linkedin/linkedin_evidence.md` |
+| Capstone `.gitignore` | **Done** (tested: blocks raw data, database and salt) | Remove stale files from earlier versions still tracked | `06_fixes/apply_fixes.sh` |
+| A4 `.gitignore` | **Done** | Delete `check_repo (1).py`; add dashboard link to README | `06_fixes/apply_fixes.sh` |
+| QuickNotes README | **Rewritten** (run steps, fake-API note, structure, learnings) | Delete 3 duplicate `.md` files in the root; add the "Design at a glance" block; optional screenshot | `06_fixes/apply_fixes.sh` |
+| Profile repo `Chala-prog/Chala-prog` | **Not found** | Create on GitHub, then run the script | `06_fixes/Chala-prog/README.md` |
+| Career-pack repo clean-up | Duplicate copies of 5 files at the repo root | Delete them (script does it) | `06_fixes/apply_fixes.sh` |
+| Pins (capstone, A4, QuickNotes) | Chosen; pinned state can only be checked on GitHub | Verify in a private window | n/a |
+| LinkedIn headline and post | Cannot be verified from GitHub | Do it and add proof | `03_linkedin/linkedin_evidence.md` |
 | Mock interview and reflection | Reflection still a template | Hold the interview, then complete it | `05_mock_interview/live_notes_sheet.md` |
 | Written interview answers | **Done** | none | `04_interview/README.md` |
 
-**Run all repo fixes in one command:** see `06_fixes/README.md` (`bash 06_fixes/apply_fixes.sh`). Then tick the boxes below.
+**Run all repo fixes in one command:** see `06_fixes/README.md`. Then tick the boxes below.
 
 # Task 1 - Portfolio: make every repo recruiter-ready, then pin three
 

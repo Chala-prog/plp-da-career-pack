@@ -32,7 +32,7 @@
 |---|---|---|
 | Explaining results to a non-technical audience | A4 board report | Turned EDA and sales data into a one-page, phone-friendly report with a Big Idea, an SCR storyline and a before/after chart makeover; 150-word board summary: revenue KES 71.8M, Q2 flat (-0.3%), 85% from two products, Mombasa and Nakuru down about a quarter |
 | Finding the pattern, not just the average | A4 student EDA | Study hours strongest driver (r = 0.70); county and gender barely matter (chi-square p = 0.92; gender gap 0.2 points, p = 0.73); a simple rule captures 88.9% of the at-risk group |
-| Designing for scale and failure | QuickNotes | Capacity estimate (231 / 462 read QPS), single-point-of-failure table with mitigations, cache-vs-stale-read trade-off |
+| Designing for scale and failure | QuickNotes | Load estimate (about 40 / 200 reads per second, 180 GB/year; read-heavy 4:1), single-point-of-failure table with mitigations, cache-vs-stale-read trade-off |
 | Honesty about limits | A4 and capstone | A4: "branch changes rest on small order counts, so treat them as signals, not proof"; capstone: growth +1.5% not significant (p = 0.65) |
 
 ## Reserve STAR prompts (prepare one real story for each from your own experience)

@@ -32,9 +32,13 @@ Repo: https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report
 
 ## QuickNotes System Design
 Repo: https://github.com/Chala-prog/quicknotes-system-design
-| Number | Where |
+| Number or claim on my CV | Where |
 |---|---|
-| About 231 average / 462 peak read QPS; 8 GB/day; 2.9 TB/year | `docs/architecture.md`, capacity estimation |
-| 4 tables; partial and full-text (GIN) indexes | `docs/data-model.md` |
-| 6 REST endpoints; JWT; 120 requests/minute | `docs/api-design.md` |
-| GET, POST, DELETE client | `api.js` |
+| 1M users, 200,000 daily active (20%) | `docs/architecture.md`, section 2 "Load estimate" |
+| About 40 average / 200 peak reads per second; about 10 / 50 writes per second; read-heavy 4:1 | `docs/architecture.md`, section 2 |
+| 500 MB/day, about 180 GB/year | `docs/architecture.md`, section 2 |
+| 99.9% availability target; note lists under 300 ms | `docs/architecture.md`, section 1 "Requirements" |
+| 4 tables (`users`, `notes`, `tags`, `note_tags`); 1:N and N:M relations; foreign keys with `ON DELETE CASCADE` | `docs/data-model.md`, "Entities", "Relationships" and "SQL schema" |
+| Composite index `(user_id, created_at DESC)` | `docs/data-model.md`, "Indexes" |
+| 8 documented endpoints; bearer-token auth; pages of 20; error codes 400/401/403/404/429; 100 requests/minute | `docs/api-design.md`, "Endpoints", "Errors" |
+| GET, POST and DELETE client with loading, error and empty states | `api.js`, `index.html` |
