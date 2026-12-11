@@ -1,6 +1,16 @@
-# Task 5b - Mock interview reflection (complete AFTER your interview)
+# Mock interview reflection
 
-> I cannot write this for you: it must describe what actually happened in your interview. Use the structure below, keep it to about 300-400 words, and be specific (quote the question, say what you did, what the interviewer said). Delete the grey guidance text.
+> **STATUS: TO COMPLETE.** This file must record the real 20-minute mock interview, so it cannot be written in advance. Steps: (1) hold the interview using `mock_interview_plan.md`; (2) take notes in `live_notes_sheet.md`; (3) replace every [bracket] below, using the sentence starters; (4) delete this status box and the grey guidance; (5) commit and push. Target: 300-400 words, about 10 minutes.
+>
+> **Checklist for a complete reflection (what an assessor looks for):**
+> - [ ] Real date, platform and interviewer name/role
+> - [ ] At least 2 specific things that went well (which question, what I said, evidence)
+> - [ ] At least 2 specific improvements, each with an action and a date
+> - [ ] Rubric scores or the interviewer's feedback in their words
+> - [ ] A concrete next-step plan (second mock, re-recorded answer, thank-you message)
+
+**Sentence starters** (use or adapt): "The interviewer asked ___ and I answered ___, which worked because ___." / "I lost time on ___ because ___; next time I will ___ by ___ (date)." / "The feedback that surprised me was ___."
+
 
 **Date / format / interviewer:** [e.g. 14 Dec 2026, Google Meet, name and role]
 **Length:** [20 minutes]

@@ -11,6 +11,23 @@ A job-search toolkit that turns six weeks of data-analytics work into evidence e
 | 2 | [Student EDA & Board Report (A4)](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report) | 1,200 students; study hours r = 0.70; one-page board report; Looker Studio dashboard |
 | 3 | [QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design) | PostgreSQL schema, REST API spec and capacity model for 1M daily users |
 
+## What hiring managers look for, and where to find the evidence
+A senior analyst reviewing junior candidates looks for three things: **frame the problem, be trusted with data, explain it simply.** Tools change; these habits last.
+| Habit | Evidence in my work |
+|---|---|
+| **Frame a problem** | Capstone project brief (stakeholder, decision, five analytical questions, success measures); A4 storyboard written before any plotting |
+| **Be trusted with data** | Six-dimension audit and a cleaning log where every raw row is accounted for; privacy statement; honest limitations; a mistake I caught and corrected |
+| **Explain it simply** | [90-second plain-language walkthrough](04_interview/hiring_manager_lens.md), two-page executive summary, one-page board report, and a [number-to-code map](04_interview/number_to_code_map.md) showing the file behind every CV figure |
+
+## Status board (verified on GitHub, 10 Dec 2026)
+| Task | Status | Where |
+|---|---|---|
+| 1. Portfolio: READMEs, pins | Capstone and A4 READMEs strong; QuickNotes README, profile repo and `.gitignore` files **ready to apply with one script** | [`06_fixes/`](06_fixes), [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md) |
+| 2. CV projects section | Done | [`02_cv/`](02_cv) |
+| 3. LinkedIn headline and post | Text ready; **proof to add** (screenshots and post link) | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md) |
+| 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
+| 5. Mock interview | Plan, question sheet, rubric and live notes sheet ready; **reflection to complete after the interview** | [`05_mock_interview/`](05_mock_interview) |
+
 ## What is in this repository
 | Task | Folder / file | What it contains |
 |---|---|---|
@@ -21,6 +38,7 @@ A job-search toolkit that turns six weeks of data-analytics work into evidence e
 | 5. Mock interview | [`05_mock_interview/`](05_mock_interview) | 20-minute plan, interviewer question sheet, scoring rubric, reflection template |
 
 ## Your action list (things only you can do)
+0. [ ] Run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh`, then `bash 06_fixes/apply_fixes.sh` (fixes the other four repos).
 1. [ ] Apply the fixes in `01_portfolio/pinned_repos_review.md` (A4: 4 small fixes; QuickNotes: replace README). Fill each repo's "About" box.
 2. [x] Pins chosen: capstone, A4, QuickNotes (order them in that sequence).
 3. [ ] Create the profile repo `Chala-prog/Chala-prog` and paste `01_portfolio/github_profile_README.md`.
@@ -37,9 +55,10 @@ Every number about the capstone, A4 and QuickNotes comes from the repositories t
 README.md
 01_portfolio/    portfolio_checklist.md, pinned_repos_review.md, quicknotes_README_improved.md, assignment_readme_template.md, github_profile_README.md
 02_cv/           cv_data_analytics_projects.docx / .md
-03_linkedin/     linkedin_profile_updates.md, linkedin_post_capstone.md, capstone_chart_linkedin.png
-04_interview/    technical_answers.md, behavioural_star_answers.md, sql_examples.sql
-05_mock_interview/ mock_interview_plan.md, mock_interview_reflection.md
+03_linkedin/     linkedin_profile_updates.md, linkedin_post_capstone.md, linkedin_evidence.md, capstone_chart_linkedin.png, evidence/
+04_interview/    README.md (answers at a glance), technical_answers.md, hiring_manager_lens.md, number_to_code_map.md, behavioural_star_answers.md, sql_examples.sql
+05_mock_interview/ mock_interview_plan.md, live_notes_sheet.md, mock_interview_reflection.md
+06_fixes/        apply_fixes.sh + ready-to-commit files for the other four repos
 ```
 
 ## Licence
