@@ -2,14 +2,14 @@
 
 Use this if you cannot run `apply_fixes.sh`. There are two ways: **A) a terminal inside your browser (GitHub Codespaces)**, best for repos with many files; **B) clicking in GitHub**, fine for small repos. Do them in the order below. Each repo takes about 3 minutes.
 
-## What is left to fix (verified 11 Dec 2026)
-| Repo | Fix |
+## What is left to fix (re-checked 11 Dec 2026)
+| Repo | Current status and remaining fix |
 |---|---|
-| Capstone | delete 26 stale files from earlier versions (use **A**) |
-| A4 | delete `check_repo (1).py`; add the dashboard link to the README (use **B**) |
-| QuickNotes | delete 3 duplicate `.md` files in the root; paste the "Design at a glance" block into the README (use **B**) |
-| Career pack (`plp-da-career-pack`) | delete 9 root duplicates and 2 outdated drafts (use **A** or **B**) |
-| Profile repo | **done**; just pin your 3 repos |
+| Capstone | Cleanup complete; no stale paths from the script list remain |
+| A4 | delete `check_repo (1).py`, add the dashboard link, rerun notebooks (outputs currently in 11/16 and 3/9 code cells), fill About box |
+| QuickNotes | delete 3 byte-identical root copies of `docs/*.md`; insert the "Design at a glance" block; screenshot optional |
+| Career pack (`plp-da-career-pack`) | delete 9 duplicate root files and 2 superseded drafts |
+| Profile repo | **done**; verify pins and profile links in a private window |
 
 ---
 ## A) Browser terminal (GitHub Codespaces)
@@ -57,9 +57,9 @@ Delete these 11 files (each: open > **...** > **Delete file** > commit; you can 
 
 ---
 ## Check when finished (private window)
-- [ ] Capstone: no `presentation/`, `outputs/excel/`, `SYNC_TO_GITHUB.txt` in the file list; `sql/queries.sql` and `run_all.py` are still there.
-- [ ] A4: one `check_repo.py`; the live dashboard link shows under the title.
-- [ ] QuickNotes: root has `README.md`, `api.js`, `index.html`, `style.css`, `docs/` only; the README shows "Design at a glance".
-- [ ] Career pack: root has only `README.md` and the numbered folders.
+- [x] Capstone: stale script targets are absent; `sql/queries.sql` and `run_all.py` remain.
+- [ ] A4: remove `check_repo (1).py`, add dashboard URL, refresh notebook outputs, and fill About box.
+- [ ] QuickNotes: remove the three duplicate root docs; add "Design at a glance" to README; optional screenshot.
+- [ ] Career pack: remove 9 duplicate root files and 2 superseded drafts; retain README and numbered folders.
 - [ ] Profile page shows your README and the 3 pinned repos.
 Then update the "Status board" in `01_portfolio/portfolio_checklist.md`.
