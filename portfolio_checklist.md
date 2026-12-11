@@ -3,11 +3,11 @@
 ## Status board (re-checked on GitHub, 11 Dec 2026)
 | Item | Status | What is left | How |
 |---|---|---|---|
-| Profile repo `Chala-prog/Chala-prog` | **Done**: repo exists, README live and identical to `06_fixes/Chala-prog/README.md` | Pin the 3 repos; check in a private window | `GITHUB_PROFILE_GUIDE` steps (pins) |
-| Capstone `.gitignore` | **Done** (tested: blocks raw data, database and salt) | Delete 26 stale tracked files from earlier versions | script step 1 or `06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md` |
-| A4 `.gitignore` | **Done** | Delete `check_repo (1).py`; add live dashboard link to README | script step 2 or manual guide |
-| QuickNotes README | **Rewritten** | Delete 3 duplicate `.md` files in the root; add "Design at a glance" block; optional screenshot | script step 3 or manual guide |
-| Career-pack repo clean-up | 9 duplicate files at the repo root; 2 obsolete QuickNotes drafts with outdated numbers | Delete them | script step 5 or manual guide |
+| Profile repo `Chala-prog/Chala-prog` | **Done**: repo exists and README is live | Pin the 3 repos in the chosen order; verify in a private window | Profile page > Customize your pins |
+| Capstone `.gitignore` and cleanup | **Done** (ignore rules verified; stale tracked files are now absent) | No remaining repository cleanup identified | n/a |
+| A4 `.gitignore` | **Done** | Delete `check_repo (1).py`; add dashboard URL; rerun notebooks (outputs saved in 11/16 and 3/9 code cells); fill About box | script step 2 / manual guide, then run notebooks |
+| QuickNotes README | Run instructions and API persistence caveat are live; summary block still missing | Delete 3 byte-identical root copies of `docs/*.md`; insert "Design at a glance"; optional screenshot | script step 3 or manual guide |
+| Career-pack repo clean-up | **Still present:** 9 duplicate files at the root and 2 superseded QuickNotes drafts | Delete the duplicates and drafts; keep the canonical copies in numbered folders | script step 5 or manual guide |
 | Pins (capstone, A4, QuickNotes) | Chosen; pinned state can only be checked on GitHub | Verify in a private window | n/a |
 | LinkedIn headline and post | Cannot be verified from GitHub | Do it and add proof | `03_linkedin/linkedin_evidence.md` |
 | Mock interview and reflection | Reflection still a template | Hold the interview, then complete it | `05_mock_interview/live_notes_sheet.md` |
@@ -57,7 +57,7 @@ To change pins: https://github.com/Chala-prog > **Customize your pins** > tick u
 ## C. Profile polish (10 minutes)
 - Profile photo, name, location (country), and a bio of one line: `Junior Data Analyst | Python · SQL · pandas · Data Visualisation`.
 - Add your LinkedIn and dashboard in the profile links.
-- Create the special profile README: new repo named exactly **`Chala-prog`** (same as your username), tick "Add a README", paste `github_profile_README.md`.
+- The profile README is live in `Chala-prog/Chala-prog`; check the profile links and pin order in a private window.
 - Create/keep `plp-da-career-pack` public with this pack's contents (it is itself evidence of professionalism).
 - Delete or archive empty repos; unfinished repos pinned on a profile hurt more than help.
 
