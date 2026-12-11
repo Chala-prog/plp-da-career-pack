@@ -1,13 +1,13 @@
 # Portfolio checklist
 
 ## Status board (re-checked on GitHub, 11 Dec 2026)
-| Item | Status | What is left | Fix |
+| Item | Status | What is left | How |
 |---|---|---|---|
-| Capstone `.gitignore` | **Done** (tested: blocks raw data, database and salt) | Remove stale files from earlier versions still tracked | `06_fixes/apply_fixes.sh` |
-| A4 `.gitignore` | **Done** | Delete `check_repo (1).py`; add dashboard link to README | `06_fixes/apply_fixes.sh` |
-| QuickNotes README | **Rewritten** (run steps, fake-API note, structure, learnings) | Delete 3 duplicate `.md` files in the root; add the "Design at a glance" block; optional screenshot | `06_fixes/apply_fixes.sh` |
-| Profile repo `Chala-prog/Chala-prog` | **Not found** | Create on GitHub, then run the script | `06_fixes/Chala-prog/README.md` |
-| Career-pack repo clean-up | Duplicate copies of 5 files at the repo root | Delete them (script does it) | `06_fixes/apply_fixes.sh` |
+| Profile repo `Chala-prog/Chala-prog` | **Done**: repo exists, README live and identical to `06_fixes/Chala-prog/README.md` | Pin the 3 repos; check in a private window | `GITHUB_PROFILE_GUIDE` steps (pins) |
+| Capstone `.gitignore` | **Done** (tested: blocks raw data, database and salt) | Delete 26 stale tracked files from earlier versions | script step 1 or `06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md` |
+| A4 `.gitignore` | **Done** | Delete `check_repo (1).py`; add live dashboard link to README | script step 2 or manual guide |
+| QuickNotes README | **Rewritten** | Delete 3 duplicate `.md` files in the root; add "Design at a glance" block; optional screenshot | script step 3 or manual guide |
+| Career-pack repo clean-up | 9 duplicate files at the repo root; 2 obsolete QuickNotes drafts with outdated numbers | Delete them | script step 5 or manual guide |
 | Pins (capstone, A4, QuickNotes) | Chosen; pinned state can only be checked on GitHub | Verify in a private window | n/a |
 | LinkedIn headline and post | Cannot be verified from GitHub | Do it and add proof | `03_linkedin/linkedin_evidence.md` |
 | Mock interview and reflection | Reflection still a template | Hold the interview, then complete it | `05_mock_interview/live_notes_sheet.md` |

@@ -22,8 +22,8 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 ## Status board (verified on GitHub, 11 Dec 2026)
 | Task | Status | Where |
 |---|---|---|
-| 1. Portfolio: READMEs, pins | `.gitignore` added to capstone and A4; QuickNotes README rewritten; **left:** stale files, A4 duplicate and dashboard link, QuickNotes design block, profile repo: one script does all | [`06_fixes/`](06_fixes), [`01_portfolio/pinned_repos_review.md`](01_portfolio/pinned_repos_review.md) |
-| 2. CV projects section | Done (QuickNotes bullet updated to match the current docs) | [`02_cv/`](02_cv) |
+| 1. Portfolio: READMEs, pins | **Done:** profile repo `Chala-prog/Chala-prog` live; `.gitignore` in capstone and A4; QuickNotes README rewritten. **Left:** delete stale or duplicate files in 4 repos, A4 dashboard link, QuickNotes design block | [`06_fixes/`](06_fixes), [`01_portfolio/pinned_repos_review.md`](01_portfolio/pinned_repos_review.md) |
+| 2. CV projects section | Done (QuickNotes bullet matches the current docs) | [`02_cv/`](02_cv) |
 | 3. LinkedIn headline and post | Text ready; **proof to add** (screenshots and post link) | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md) |
 | 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
 | 5. Mock interview | Plan, question sheet, rubric and live notes ready; **reflection to complete after the interview** | [`05_mock_interview/`](05_mock_interview) |
@@ -38,7 +38,8 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | 5. Mock interview | [`05_mock_interview/`](05_mock_interview) | 20-minute plan, interviewer question sheet, scoring rubric, reflection template |
 
 ## Your action list (things only you can do)
-0. [ ] Create the profile repo `Chala-prog/Chala-prog` on GitHub, then run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh` and `bash 06_fixes/apply_fixes.sh` (fixes the other repos and tidies this one).
+0. [x] Profile repo `Chala-prog/Chala-prog` created.
+0. [ ] Tidy the other repos: run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh` then `bash 06_fixes/apply_fixes.sh`, or follow `06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md` (browser only).
 1. [ ] Apply the fixes in `01_portfolio/pinned_repos_review.md` (A4: 4 small fixes; QuickNotes: replace README). Fill each repo's "About" box.
 2. [x] Pins chosen: capstone, A4, QuickNotes (order them in that sequence).
 3. [ ] Create the profile repo `Chala-prog/Chala-prog` and paste `01_portfolio/github_profile_README.md`.

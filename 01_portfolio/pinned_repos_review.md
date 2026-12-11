@@ -27,7 +27,7 @@ Still to do:
 All facts in the insert block were checked against the current documents: 4 tables; 8 endpoints; 200,000 DAU; about 40 / 200 reads per second; 180 GB/year.
 
 ## D. Profile repo
-`Chala-prog/Chala-prog` does not exist yet. Create it at https://github.com/new (name exactly `Chala-prog`, Public, tick "Add a README"), then run the fix script, which pastes in the profile README.
+**Done (11 Dec 2026):** `Chala-prog/Chala-prog` exists and its README is identical to `06_fixes/Chala-prog/README.md`. Remaining: pin the three repos and check the profile in a private window.
 
 ## E. An honest note on the mix of pins
 QuickNotes is a software-design project and an analyst hiring manager will read it less closely than your analytics work. The CV frames it as SQL schema design, indexing, API and load-estimation thinking. If one of A1-A3 is a SQL, statistics or dashboard project, it may serve the third pin better; keep QuickNotes if you also want to show breadth. Your call.

@@ -1,8 +1,10 @@
-<!-- Save as README.md in a NEW public repository named exactly: Chala-prog (same as your username) -->
+<!-- Reference copy of the live profile README in the repo Chala-prog/Chala-prog (kept in sync 11 Dec 2026) -->
 # Hi, I'm Chala Wakshuma 👋
 **Junior Data Analyst | Python · SQL · pandas · Data Visualisation**
 
 I turn messy data into decisions: clean it, analyse it with SQL and Python, and explain it so a non-technical stakeholder can act.
+
+📍 Open to junior data analyst roles · 🔗 [Live dashboard](https://datastudio.google.com/s/kVu4JE7gFjY) · 📄 [Executive summary of my capstone](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma/blob/main/reports/executive_summary.md)
 
 ## Pinned projects
 | Project | What I did | Tools |

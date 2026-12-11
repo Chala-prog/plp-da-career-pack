@@ -67,17 +67,18 @@ PY
   fi )
 finish $R "Remove duplicate design docs from root; add design-at-a-glance summary"
 
-echo "== 4/5 profile repo: $OWNER/$OWNER"
+echo "== 4/5 profile repo: $OWNER/$OWNER (exists: left unchanged)"
 R=$OWNER
 if clone $R 2>/dev/null; then
-  cp "$HERE/Chala-prog/README.md" "$WORK/$R/README.md"; finish $R "Add profile README"
+  if [ -f "$WORK/$R/README.md" ]; then echo "[$R] profile README already live: not touching it"
+  else cp "$HERE/Chala-prog/README.md" "$WORK/$R/README.md"; finish $R "Add profile README"; fi
 else
   echo "[$R] NOT FOUND: create it first at https://github.com/new (name exactly: $OWNER, Public, tick 'Add a README'), then re-run."
 fi
 
-echo "== 5/5 career pack: remove duplicate copies at the repo root and the superseded QuickNotes README draft"
+echo "== 5/5 career pack: remove duplicate copies at the repo root and the superseded QuickNotes drafts"
 R=plp-da-career-pack; clone $R
 ( cd "$WORK/$R"
-  git rm -q --ignore-unmatch apply_fixes.sh hiring_manager_lens.md linkedin_evidence.md live_notes_sheet.md number_to_code_map.md interview_README.md 01_portfolio/quicknotes_README_improved.md 06_fixes/quicknotes-system-design/README.md )
+  git rm -q --ignore-unmatch apply_fixes.sh hiring_manager_lens.md linkedin_evidence.md live_notes_sheet.md number_to_code_map.md README_insert.md cv_data_analytics_projects.docx pinned_repos_review.md portfolio_checklist.md 06_fixes_README.md interview_README.md 01_portfolio/quicknotes_README_improved.md 06_fixes/quicknotes-system-design/README.md )
 finish $R "Remove duplicate root files and superseded draft"
 echo "Done."

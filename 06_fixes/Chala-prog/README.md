@@ -3,6 +3,8 @@
 
 I turn messy data into decisions: clean it, analyse it with SQL and Python, and explain it so a non-technical stakeholder can act.
 
+📍 Open to junior data analyst roles · 🔗 [Live dashboard](https://datastudio.google.com/s/kVu4JE7gFjY) · 📄 [Executive summary of my capstone](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma/blob/main/reports/executive_summary.md)
+
 ## Pinned projects
 | Project | What I did | Tools |
 |---|---|---|
