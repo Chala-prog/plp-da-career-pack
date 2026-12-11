@@ -1,12 +1,12 @@
 # Portfolio checklist
 
-## Status board (verified by reading GitHub on 10 Dec 2026)
+## Status board (verified by reading GitHub on 11 Dec 2026)
 | Item | Status on GitHub | What to do | Ready-to-use fix |
 |---|---|---|---|
 | Profile repo `Chala-prog/Chala-prog` (profile README) | **Not found** | Create the repo on GitHub (public, tick "Add a README"), then paste the file | `06_fixes/Chala-prog/README.md` |
 | QuickNotes README | **Old README still live** (last commit 7 Oct); improved version exists only in this pack | Replace the repo README; add `docs/screenshot.png` | `06_fixes/quicknotes-system-design/README.md` |
-| A4 `.gitignore` | **Missing**; `check_repo (1).py` duplicate still present | Add `.gitignore`, delete the duplicate, add the dashboard link to the README | `06_fixes/plp-da-a4-student-eda-and-board-report/` |
-| Capstone `.gitignore` | **Missing on GitHub** (risk: raw data or `.salt` could be committed); stale files from earlier versions still there | Add `.gitignore`, delete stale files | `06_fixes/plp-capstone.../` |
+| A4 `.gitignore` | **Added on GitHub (11 Dec)** | Other A4 cleanup and README updates from the review still need verification | `06_fixes/plp-da-a4-student-eda-and-board-report/` |
+| Capstone `.gitignore` | **Added on GitHub (11 Dec)**; stale-file cleanup from the earlier review is not confirmed | Check whether any stale files remain and remove only if present | `06_fixes/plp-capstone.../` |
 | Pins (capstone, A4, QuickNotes) | Chosen; pinned state cannot be checked from outside GitHub | Verify in a private window | n/a |
 | LinkedIn headline and post | Cannot be verified from GitHub | Do it, add proof | `03_linkedin/linkedin_evidence.md` |
 | Mock interview and reflection | Reflection still a template | Hold the interview, then complete it | `05_mock_interview/live_notes_sheet.md` |
