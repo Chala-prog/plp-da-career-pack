@@ -37,16 +37,14 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | 4. Interview prep | [`04_interview/`](04_interview) | 5 technical answers, 2 STAR answers, runnable `sql_examples.sql` |
 | 5. Mock interview | [`05_mock_interview/`](05_mock_interview) | 20-minute plan, interviewer question sheet, scoring rubric, reflection template |
 
-## Your action list (things only you can do)
-0. [x] Profile repo `Chala-prog/Chala-prog` created and README is live.
-0. [ ] Finish the verified remaining cleanup: A4 duplicate/dashboard link/notebook outputs, QuickNotes duplicate docs/design block, and career-pack duplicate files. See [`portfolio_checklist.md`](portfolio_checklist.md) and [`06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md`](06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md); the capstone stale-file cleanup is already complete.
-1. [ ] Complete the remaining fixes in `pinned_repos_review.md` and fill each pinned repo's "About" box.
-2. [x] Pins chosen: capstone, A4, QuickNotes (order them in that sequence).
-3. [x] Profile repo `Chala-prog/Chala-prog` exists and its README is live; verify profile links and pins in a private window.
-4. [ ] Paste `02_cv/cv_data_analytics_projects.docx` (already contains all three pinned projects) into your CV; optionally add A1-A3.
-5. [ ] Update your LinkedIn headline and About; publish the post with `capstone_chart_linkedin.png`.
-6. [ ] Practise `04_interview/` answers aloud; run `sql_examples.sql` once.
-7. [ ] Do the 20-minute mock interview; write the reflection (`05_mock_interview/mock_interview_reflection.md`).
+## Your action list
+- [x] Create the `Chala-prog/Chala-prog` profile repo and publish its README.
+- [ ] Finish the verified repository cleanup and remaining A4/QuickNotes updates; see [`portfolio_checklist.md`](portfolio_checklist.md) and [`06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md`](06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md).
+- [ ] Add About descriptions/topics for the pinned repos; verify pin order and links in a private window.
+- [ ] Paste `02_cv/cv_data_analytics_projects.docx` into your CV; optionally add A1-A3.
+- [ ] Update your LinkedIn headline and About; publish the post with `capstone_chart_linkedin.png` and add proof.
+- [ ] Practise `04_interview/` answers aloud; run `sql_examples.sql` once.
+- [ ] Do the 20-minute mock interview and complete the reflection (`05_mock_interview/mock_interview_reflection.md`).
 
 ## Honest-evidence rule
 Every number about the capstone, A4 and QuickNotes comes from the repositories themselves (re-checked on 11 Dec 2026). For assignments A1-A3 (not pinned) the pack contains templates only: add only numbers that appear in your own repos, and only claim what you can explain.
