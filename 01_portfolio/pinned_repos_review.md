@@ -1,4 +1,4 @@
-# Review of your three pinned repositories (read on 10 Dec 2026)
+# Review of your three pinned repositories (updated 11 Dec 2026)
 
 Pinned: **Capstone**, **A4 Student EDA & Board Report**, **QuickNotes System Design**.
 
@@ -10,13 +10,13 @@ Pinned: **Capstone**, **A4 Student EDA & Board Report**, **QuickNotes System Des
 | QuickNotes | partly | no number in README (the numbers are hidden in `docs/`) | no | broken "How to Run" | Content is good, README needs the replacement below |
 
 ## A. Capstone
-Already complete. Remaining: add the repo "About" box (description, dashboard link, topics) and sync the latest files (see `SYNC_TO_GITHUB.txt` from the capstone pack).
+The `.gitignore` is now on GitHub. Remaining: add the repo "About" box (description, dashboard link, topics); the earlier stale-file cleanup has not been rechecked.
 
 ## B. A4 Student EDA & Board Report: 4 small fixes
 1. **Delete the duplicate file** `check_repo (1).py` (keep `check_repo.py` or move both to a `tools/` folder). Duplicates with "(1)" look careless.
 2. **Add the live dashboard link to the README** (it is only in `dashboard.md`). Insert under the title: `**Live dashboard:** https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd`
 3. **Put the result before the table of requirements.** Move the "Final one-page board report" image and the 150-word Board Summary directly under the title; recruiters see the picture first and the requirements table (which is for your reviewer) lower down.
-4. **Add a `.gitignore`** (`__pycache__/`, `.ipynb_checkpoints/`, `.DS_Store`) and the repo About box with topics: `exploratory-data-analysis` `python` `pandas` `data-storytelling` `looker-studio` `dashboard`.
+4. The `.gitignore` is now on GitHub; add the repo About box with topics: `exploratory-data-analysis` `python` `pandas` `data-storytelling` `looker-studio` `dashboard`.
 Also: `student_eda.ipynb` and `board_report.ipynb` have only a few cells with saved outputs (11 of 45 and 3 of 23 code cells). Re-run them (`jupyter nbconvert --to notebook --execute --inplace ...`) and commit so GitHub shows the results without anyone running code.
 
 ## C. QuickNotes: replace the README
