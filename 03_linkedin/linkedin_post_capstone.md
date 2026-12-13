@@ -18,7 +18,7 @@ My recommendation: a targeted win-back campaign before the autumn peak, with a h
 How I did it: Python (pandas, SciPy) · SQL (JOINs, HAVING, window functions) · RFM segmentation · Looker Studio · Excel. One command re-creates every number, and customer IDs are pseudonymised.
 
 Repo: https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma
-Dashboard: https://datastudio.google.com/s/kVu4JE7gFjY
+Dashboard: https://datastudio.google.com/s/qc5gYRzlBsY
 
 Thank you to the Power Learn Project team and my mentors. What would you have checked next?
 

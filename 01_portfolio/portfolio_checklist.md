@@ -38,7 +38,7 @@ Open each repository on GitHub and tick every box. Use `assignment_readme_templa
 
 **Repo "About" box (right side of the repo page > gear icon).** Add a one-line description, the dashboard/website link, and 5-8 topics. For the capstone:
 - Description: `Retail analytics: RFM segmentation, SQL + Python analysis and Looker Studio dashboard on 1.07M transactions (UCI Online Retail II)`
-- Website: `https://datastudio.google.com/s/kVu4JE7gFjY`
+- Website: `https://datastudio.google.com/s/qc5gYRzlBsY`
 - Topics: `data-analytics` `python` `sql` `pandas` `rfm-analysis` `customer-segmentation` `looker-studio` `sqlite`
 
 ## B. Pinned repositories (decided)

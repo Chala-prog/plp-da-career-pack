@@ -2,7 +2,7 @@
 
 **Owner:** Chala Wakshuma | GitHub: [@Chala-prog](https://github.com/Chala-prog) | LinkedIn: [linkedin.com/in/chala-wakshuma-a3b681184](https://www.linkedin.com/in/chala-wakshuma-a3b681184)
 
-A job-search toolkit that turns six weeks of data-analytics work into evidence employers can find and understand. The headline project is the capstone: **[Retail & E-commerce Performance](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma)** ([live dashboard](https://datastudio.google.com/s/kVu4JE7gFjY)), an analysis of 1.07M retail transactions showing that 25% of customers generate 70% of spend and that 344 high-value customers had lapsed (£951k → £179k a year).
+A job-search toolkit that turns six weeks of data-analytics work into evidence employers can find and understand. The headline project is the capstone: **[Retail & E-commerce Performance](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma)** ([live dashboard](https://datastudio.google.com/s/qc5gYRzlBsY)), an analysis of 1.07M retail transactions showing that 25% of customers generate 70% of spend and that 344 high-value customers had lapsed (£951k → £179k a year).
 
 ## Pinned projects (evidence base)
 | Pin | Repository | Headline evidence |

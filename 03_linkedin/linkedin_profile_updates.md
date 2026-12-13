@@ -22,7 +22,7 @@ Open to junior data analyst roles. Portfolio: github.com/Chala-prog
 
 ## 3. Featured section (add these 3 items)
 1. Capstone repo: https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma
-2. Capstone dashboard: https://datastudio.google.com/s/kVu4JE7gFjY
+2. Capstone dashboard: https://datastudio.google.com/s/qc5gYRzlBsY
 3. Student EDA & Board Report: https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report
 4. Duka Electronics dashboard (A4): https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd
 5. QuickNotes System Design: https://github.com/Chala-prog/quicknotes-system-design
