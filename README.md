@@ -48,7 +48,7 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 ## Your action list (things only you can do)
 - [x] Profile repo `Chala-prog/Chala-prog` created and README published.
 - [x] Dashboard link updated to https://datastudio.google.com/s/qc5gYRzlBsY (this pack; capstone and profile via the script and `capstone_dashboard_link_update.zip`).
-- [ ] Run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh`, then `bash 06_fixes/apply_fixes.sh` (Git Bash; no Python needed), or follow `06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md`.
+- [ ] Run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh`, then `bash 06_fixes/apply_fixes.sh` (Git Bash; no Python needed; full guide: `06_fixes/HOW_TO_RUN_APPLY_FIXES.md`), or follow `06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md`.
 - [ ] Upload `capstone_dashboard_link_update.zip` contents to the capstone repo (PDFs, slides and Excel embed the link).
 - [ ] Fill each pinned repo's About description and topics; verify pins in a private window.
 - [ ] Paste `02_cv/cv_data_analytics_projects.docx` into your CV; optionally add A1-A3.
