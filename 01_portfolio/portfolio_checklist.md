@@ -3,11 +3,15 @@
 ## Status board (re-checked on GitHub, 11 Dec 2026)
 | Item | Status | What is left | How |
 |---|---|---|---|
-| Profile repo `Chala-prog/Chala-prog` | **Done**: repo exists, README live and identical to `06_fixes/Chala-prog/README.md` | Pin the 3 repos; check in a private window | `GITHUB_PROFILE_GUIDE` steps (pins) |
-| Capstone `.gitignore` | **Done** (tested: blocks raw data, database and salt) | Delete 26 stale tracked files from earlier versions | script step 1 or `06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md` |
-| A4 `.gitignore` | **Done** | Delete `check_repo (1).py`; add live dashboard link to README | script step 2 or manual guide |
-| QuickNotes README | **Rewritten** | Delete 3 duplicate `.md` files in the root; add "Design at a glance" block; optional screenshot | script step 3 or manual guide |
-| Career-pack repo clean-up | 9 duplicate files at the repo root; 2 obsolete QuickNotes drafts with outdated numbers | Delete them | script step 5 or manual guide |
+| Profile repo `Chala-prog/Chala-prog` | **Done** (repo and README live) | Update dashboard link to the new share link; pin the 3 repos | script step 4; pins on GitHub |
+| Capstone `.gitignore` | **Done** (tested: blocks raw data, database and salt) | none | n/a |
+| Capstone stale files | **Done** (0 stale files tracked) | none | n/a |
+| Capstone dashboard link | Old link still in README, summary, slides, visual report, Excel | Replace with `https://datastudio.google.com/s/qc5gYRzlBsY` | script step 1 (text) + `capstone_dashboard_link_update.zip` (PDF/PPTX/XLSX) |
+| A4 `.gitignore` | **Done** | none | n/a |
+| A4 notebooks | **Verified complete**: 11/16 and 3/9 code cells have output; the rest save charts to `figures/` and print nothing (re-running changes nothing) | none | n/a |
+| A4 duplicate file and dashboard link | `check_repo (1).py` present; README lacks live link | Delete the file; add the link | script step 2 |
+| QuickNotes README | **Rewritten** | Delete 3 root duplicates; add "Design at a glance" block | script step 3 |
+| Career-pack repo | Duplicate files at the repo root and 2 obsolete drafts | Delete them; upload this pack's files | script step 5 |
 | Pins (capstone, A4, QuickNotes) | Chosen; pinned state can only be checked on GitHub | Verify in a private window | n/a |
 | LinkedIn headline and post | Cannot be verified from GitHub | Do it and add proof | `03_linkedin/linkedin_evidence.md` |
 | Mock interview and reflection | Reflection still a template | Hold the interview, then complete it | `05_mock_interview/live_notes_sheet.md` |

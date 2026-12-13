@@ -10,12 +10,12 @@ Pinned: **Capstone**, **A4 Student EDA & Board Report**, **QuickNotes System Des
 | QuickNotes | yes | partly (numbers are in `docs/`, not on the README's first screen) | no | **yes**: README now has run steps | n/a (no generated files) | Good; 3 small improvements left |
 
 ## A. Capstone: what is left
-`.gitignore` is in and correct. Still tracked on GitHub from earlier versions (delete them; the capstone code does not use them): `presentation/`, `SYNC_TO_GITHUB.txt`, `dashboard/dashboard_preview.png`, `docs/06_executive_summary.*`, `notebooks/retail_analysis_walkthrough.ipynb`, `outputs/excel/` (and any old `sql/q*.sql` or `src/step[1-5]_*.py`). `06_fixes/apply_fixes.sh` removes them.
+`.gitignore` is in and correct, and all stale files are gone. The only remaining item is the **dashboard link**: the new share link is `https://datastudio.google.com/s/qc5gYRzlBsY`; it must replace the old one in the README, executive summary, slides, visual report and Excel (`capstone_dashboard_link_update.zip` has all of them).
 
 ## B. A4: what is left
 1. Delete the duplicate file `check_repo (1).py` (keep `check_repo.py`).
 2. Add the live dashboard link to the README (it is only in `dashboard.md`): `**Live dashboard:** https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd`
-3. Re-run both notebooks so their outputs are saved (only 11 of 45 and 3 of 23 code cells have outputs): `jupyter nbconvert --to notebook --execute --inplace student_eda.ipynb board_report.ipynb`.
+3. ~~Re-run the notebooks~~ **Not needed (verified 11 Dec):** 11 of 16 and 3 of 9 code cells have saved output; the other cells save charts to `figures/` and print nothing. (An earlier version of this review miscounted cells.)
 4. Fill the About box (topics: `exploratory-data-analysis` `python` `pandas` `data-storytelling` `looker-studio`).
 
 ## C. QuickNotes: what is left (the README rewrite is done)

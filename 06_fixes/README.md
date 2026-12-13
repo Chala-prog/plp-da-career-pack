@@ -1,26 +1,29 @@
-# 06_fixes: remaining portfolio cleanup
+# 06_fixes: remaining portfolio fixes (updated 11 Dec 2026)
 
-Live GitHub check (11 Dec 2026): capstone stale-file cleanup and both `.gitignore` files are complete; the profile repo and README exist. The script changes are only partly reflected remotely: A4, QuickNotes, and career-pack cleanup remain. This script does not overwrite your README text; review the gaps below before running it again.
+Verified on GitHub: profile repo live; `.gitignore` in capstone and A4; capstone stale files removed. This script does what is **still** open and never overwrites your own text. **It needs no Python**, so it works in Git Bash on Windows (an earlier version used `python3`, which often fails on Windows and stopped the run after step 1).
 
 | Repo | What the script does |
 |---|---|
-| `plp-capstone-retail-and-E-commerce-performance-chala-wakshuma` | cleanup is complete; no further stale paths from the script list were found |
-| `plp-da-a4-student-eda-and-board-report` | still needs `check_repo (1).py` deleted and the live dashboard link added; notebook outputs are incomplete (11/16 and 3/9 code cells) |
-| `quicknotes-system-design` | still has three byte-identical root copies of `docs/*.md`; README needs the "Design at a glance" block |
-| `Chala-prog` (profile) | repo and README are live; verify pins and profile links manually |
-| `plp-da-career-pack` (this repo) | 9 duplicate root files and two superseded QuickNotes drafts remain; step 5 removes them |
+| `plp-capstone-retail-and-E-commerce-performance-chala-wakshuma` | replaces the old dashboard link in text files with `https://datastudio.google.com/s/qc5gYRzlBsY` (PDFs/PPTX/XLSX: upload `capstone_dashboard_link_update.zip`) |
+| `plp-da-a4-student-eda-and-board-report` | deletes `check_repo (1).py`; adds the live dashboard link under the intro (notebooks need no change) |
+| `quicknotes-system-design` | deletes the three root duplicates of `docs/*.md`; inserts the "Design at a glance" block before the first section |
+| `Chala-prog` (profile) | updates the dashboard link only |
+| `plp-da-career-pack` (this repo) | deletes the duplicate root files and the two obsolete QuickNotes drafts; updates the link |
 
 ## Run
+**Full step-by-step guide (install Git, sign in, run, verify, troubleshoot): [`HOW_TO_RUN_APPLY_FIXES.md`](HOW_TO_RUN_APPLY_FIXES.md).** Short version:
 ```bash
 gh auth login                                  # once (or use a personal access token)
 DRY_RUN=1 bash 06_fixes/apply_fixes.sh         # 1) preview: commits locally, pushes nothing
 bash 06_fixes/apply_fixes.sh                   # 2) apply and push
 ```
-**No terminal?** Use [`MANUAL_CLEANUP_NO_TERMINAL.md`](MANUAL_CLEANUP_NO_TERMINAL.md): the same fixes by clicking in GitHub.
+Each step runs on its own and a summary lists any step that failed. If one fails, send me the message printed above the "FAILED" line.
+
+**No terminal?** Use [`MANUAL_CLEANUP_NO_TERMINAL.md`](MANUAL_CLEANUP_NO_TERMINAL.md).
+
+## Capstone: upload the regenerated reports (the link is inside these files)
+Unzip `capstone_dashboard_link_update.zip` and upload its files into the capstone repo with the same folder names (GitHub > **Add file > Upload files**, choose the files, commit). It contains the text files with the new link and these binaries: `reports/executive_summary.pdf/.docx`, `reports/slides.pdf/.pptx`, `reports/visual_report.pdf`, `reports/stakeholder_summary.xlsx`, `reports/dashboard.png`.
 
 ## Still manual
-- Optional screenshot of QuickNotes running, saved in that repo as `docs/screenshot.png` (re-run the script to link it).
-- Re-run the two A4 notebooks so outputs are saved: `jupyter nbconvert --to notebook --execute --inplace student_eda.ipynb board_report.ipynb`.
-- A4 notebook output refresh (current GitHub outputs: 11/16 and 3/9 code cells).
-- Fill each pinned repo's About box and topics; verify pin order and links in a private window.
-- LinkedIn post proof and mock-interview reflection remain personal follow-ups.
+- Optional screenshot of QuickNotes running as `docs/screenshot.png` (re-run the script to link it).
+- Repo About boxes and topics; pins; check everything in a private window.
