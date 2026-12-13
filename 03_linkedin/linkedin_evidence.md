@@ -15,7 +15,9 @@ Use the text in [`linkedin_post_capstone.md`](linkedin_post_capstone.md) and att
 ## Evidence table (fill in)
 | Item | Done on (date) | Evidence |
 |---|---|---|
-| Headline updated | [date] | `evidence/headline.png` (screenshot of the top of your profile) |
+| Headline text | ready | `evidence/headline.txt` |
+| Post image | ready | `evidence/post_image.png` |
+| Headline updated on LinkedIn | [date] | `evidence/headline.png` (screenshot of the top of your profile) |
 | About + Featured + Projects updated | [date] | `evidence/profile_featured.png` |
 | Post published | [date] | Link: [paste the post URL: LinkedIn > post > ... > Copy link to post] and `evidence/post.png` |
 | Engagement after 48 hours | [date] | [impressions, reactions, comments, one useful comment and my reply] |

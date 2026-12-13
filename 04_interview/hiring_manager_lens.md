@@ -1,6 +1,10 @@
 # What hiring managers actually look for, and where my evidence is
 
-> A senior analyst reviewing junior candidates looks for three things: **can they frame a problem, can they be trusted with data, and can they explain their work simply?** Tools change every few years; these three habits last a whole career.
+> **SENIOR ANALYST INSIGHT · What hiring managers actually look for**
+>
+> When I review junior analyst candidates, I look for three things. First, can they frame a problem? A project that starts with a clear business question beats a technically impressive project with no purpose. Second, can they be trusted with data? A cleaning log and honest limitations tell me they will not embarrass the team in front of leadership. Third, can they explain their work simply? If you can walk me through your capstone in plain language, then show me the code behind any number I point at, you are ready. Tools change every few years; these three habits will carry your whole career.
+
+
 
 ## 1. Can they frame a problem?
 A project that starts with a clear business question beats a technically impressive project with no purpose.
