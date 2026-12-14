@@ -8,8 +8,8 @@ A job-search toolkit that turns six weeks of data-analytics work into evidence e
 | Pin | Repository | Headline evidence |
 |---|---|---|
 | 1 | [Retail & E-commerce Performance capstone](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma) | 1.07M transactions; 25% of customers = 70% of spend; 344 lapsed high-value customers |
-| 2 | [Student EDA & Board Report (A4)](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report) | 1,200 students; study hours r = 0.70; one-page board report; Looker Studio dashboard |
-| 3 | [QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design) | PostgreSQL schema, REST API spec and load estimate for 1M users |
+| 2 | [QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design) | PostgreSQL schema, REST API spec and load estimate for 1M users |
+| 3 | [Student EDA & Board Report (A4)](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report) | 1,200 students; study hours r = 0.70; one-page board report; Looker Studio dashboard |
 
 ## Senior analyst insight: what hiring managers look for, and where to find the evidence
 
@@ -28,7 +28,7 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 ## Status board (verified on GitHub, 14 Dec 2026)
 | Task | Status | Where |
 |---|---|---|
-| 1. Portfolio: READMEs, tidy repos, pins | **Done and verified:** profile repo, display name and bio set; 3 repos pinned; About descriptions set on all 4 repos; `.gitignore` in capstone and A4; no stale or duplicate files; capstone reports carry the new dashboard link; A4 notebooks fully executed. **To do:** add repo topics (4 repos) | [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md), [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md) |
+| 1. Portfolio: READMEs, tidy repos, pins | **Done and verified:** profile repo, display name and bio set; 3 repos pinned; About descriptions set on all 4 repos; `.gitignore` in capstone and A4; no stale or duplicate files; capstone reports carry the new dashboard link; A4 notebooks fully executed. Repository descriptions and topics are set on all four repos | [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md), [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md) |
 | 2. CV projects section | Done | [`02_cv/`](02_cv) (Word and PDF) |
 | 3. LinkedIn headline and post | **Done:** headline and About updated, post published 14 Dec 2026; screenshots and post link in the evidence page | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md), [`03_linkedin/evidence/`](03_linkedin/evidence) |
 | 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
@@ -49,12 +49,12 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 - [x] Profile repo created, name and bio set, three repos pinned, repos tidied, About descriptions set.
 - [x] Dashboard link updated everywhere; capstone reports moved to the capstone repo.
 - [x] LinkedIn headline updated and post published; evidence added.
-- [ ] Add **topics** to the four repos (gear icon next to About > Topics): lists in [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md).
+- [x] Add topics and descriptions to the four portfolio repos.
 - [ ] Hold the mock interview with a peer or mentor; fill `05_mock_interview/live_notes_sheet.md`; complete `05_mock_interview/mock_interview_reflection.md`.
 - [ ] Paste [`02_cv/cv_data_analytics_projects.docx`](02_cv/cv_data_analytics_projects.docx) into your CV; optionally add A1-A3.
 
 ## Honest-evidence rule
-Every number about the capstone, A4 and QuickNotes comes from the repositories themselves (read on 10 Dec 2026). For assignments A1-A3 (not pinned) the pack contains templates only: add only numbers that appear in your own repos, and only claim what you can explain.
+Every number about the capstone, A4 and QuickNotes comes from the repositories themselves (re-checked on 14 Dec 2026). For assignments A1-A3 (not pinned) the pack contains templates only: add only numbers that appear in your own repos, and only claim what you can explain.
 
 ## Repository structure
 ```
