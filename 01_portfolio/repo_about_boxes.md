@@ -1,6 +1,6 @@
 # Repo "About" boxes and profile details: paste-ready text
 
-**Status (verified 14 Dec 2026):** About descriptions are set on all four repos and the profile has a display name and bio. **Topics are still missing on all four repos**; that is the only item left here.
+**Status (verified 14 Dec 2026):** About descriptions and topics are set on all four repos. The profile has a professional name and bio.
 
 ## 1. Profile (https://github.com/settings/profile)
 | Field | Paste |
@@ -38,5 +38,5 @@ For "Website" tick **Use your GitHub Pages website** off and paste the link; lea
 3. In the **Topics** box type a topic, press **Enter**, repeat for each topic in the list above.
 4. Click **Save changes**. The topics then show as blue tags under the description.
 
-## 3. Pin order (optional polish)
-Your pins show as capstone, QuickNotes, A4. To put A4 second: https://github.com/Chala-prog > **Customize your pins** > drag A4 above QuickNotes > **Save pins**.
+## 3. Pin order (verified)
+The profile pins are: 1) capstone, 2) QuickNotes, 3) A4. This order is already consistent with the profile and README.
