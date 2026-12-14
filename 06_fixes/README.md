@@ -1,6 +1,6 @@
 # 06_fixes: portfolio fix scripts
 
-**Status (13 Dec 2026):** `apply_fixes.sh` has been applied (repos are clean). One job remains: `MOVE_REPORTS_TO_CAPSTONE.sh` (see below). Kept for reproducibility.
+**Status (14 Dec 2026):** both scripts have been applied (repos are clean; capstone reports updated). Kept for reproducibility.
 
 ## `MOVE_REPORTS_TO_CAPSTONE.sh` (run from the root of your local clone, after `git pull`)
 ```bash

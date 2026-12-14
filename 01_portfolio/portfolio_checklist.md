@@ -1,6 +1,6 @@
 # Portfolio checklist
 
-## Status board (verified on GitHub, 13 Dec 2026)
+## Status board (verified on GitHub, 14 Dec 2026)
 | Item | Status | Evidence / what is left |
 |---|---|---|
 | Profile repo `Chala-prog/Chala-prog` | **Done** | Page renders the README; 3 repos pinned (capstone, QuickNotes, A4) |
@@ -9,11 +9,12 @@
 | A4 notebook outputs | **Done (verified)** | 11/16 and 3/9 code cells have saved output; the others save charts to `figures/` |
 | QuickNotes README; root duplicates; design block | **Done** | Root has no duplicate `.md`; "Design at a glance" in README |
 | Career-pack root clean | **Done** | No duplicate files at the root |
-| `reports/` folder in the career pack | **Fix**: 7 capstone files uploaded here by mistake | `06_fixes/MOVE_REPORTS_TO_CAPSTONE.sh` moves them to the capstone and removes the folder |
-| Capstone PDFs, slides, Excel carry the new dashboard link | **Fix**: still the old link | same script as above |
-| Repo About descriptions and topics (4 repos) | **To do** | `01_portfolio/repo_about_boxes.md` (paste-ready) |
-| Profile name and bio | **To do** | same file, section 1 |
-| LinkedIn headline and post (proof) | **To do** (cannot be verified from GitHub) | `03_linkedin/linkedin_evidence.md` |
+| `reports/` folder in the career pack | **Done** | Folder removed; files moved to the capstone |
+| Capstone PDFs, slides, Excel carry the new dashboard link | **Done** | Verified: PDFs show `qc5gYRzlBsY` |
+| Repo About descriptions (4 repos) | **Done** | Set on all four repos |
+| Repo topics (4 repos) | **To do** | `01_portfolio/repo_about_boxes.md` (paste-ready lists) |
+| Profile display name and bio | **Done** | Shown on the profile page |
+| LinkedIn headline and post (proof) | **Done** | `03_linkedin/linkedin_evidence.md`: screenshots and live post link |
 | Mock interview and reflection | **To do** (must describe a real interview) | `05_mock_interview/` |
 | Written interview answers | **Done** | `04_interview/README.md` |
 
@@ -57,15 +58,16 @@ To change pins: https://github.com/Chala-prog > **Customize your pins** > tick u
 | Relevant to the roles you apply for | Matches the job adverts' keywords (SQL, Python, Excel, dashboards) |
 
 ## C. Profile polish (status 13 Dec 2026)
-- [ ] Profile photo, **display name** and **bio** (`Junior Data Analyst | Python · SQL · pandas · Data Visualisation`): name and bio are empty, see `repo_about_boxes.md`
+- [x] Display name and bio set (profile photo: your choice)
 - [x] LinkedIn link on the profile
 - [x] Special profile README repo `Chala-prog/Chala-prog` created and published
 - [x] `plp-da-career-pack` public with this pack's contents
 - [x] No empty or unfinished repos pinned (3 pinned, all complete)
-- [ ] Repo About descriptions and topics (4 repos): see `repo_about_boxes.md`
+- [x] Repo About descriptions (4 repos)
+- [ ] Repo topics (4 repos): see `repo_about_boxes.md`
 
 ## D. Final test (do this last)
 Open your profile in a **private/incognito window** (what a recruiter sees). Can someone understand who you are, what you built and where to click in 30 seconds? Click every link.
 - [x] Profile README renders and the three pinned repos show (checked 13 Dec)
-- [ ] Name and bio show; About descriptions show on each repo
-- [ ] LinkedIn profile and post open from the evidence page
+- [x] Name, bio and About descriptions show (checked 14 Dec)
+- [x] LinkedIn post link and screenshots on the evidence page

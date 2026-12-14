@@ -25,12 +25,12 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | **Be trusted with data** | Six-dimension audit and a cleaning log where every raw row is accounted for; privacy statement; honest limitations; a mistake I caught and corrected |
 | **Explain it simply** | [90-second plain-language walkthrough](04_interview/hiring_manager_lens.md), two-page executive summary, one-page board report, and a [number-to-code map](04_interview/number_to_code_map.md) showing the file behind every CV figure |
 
-## Status board (verified on GitHub, 13 Dec 2026)
+## Status board (verified on GitHub, 14 Dec 2026)
 | Task | Status | Where |
 |---|---|---|
-| 1. Portfolio: READMEs, tidy repos, pins | **Done and verified:** profile repo live; 3 repos pinned; `.gitignore` in capstone and A4; no stale or duplicate files; A4 notebooks fully executed. **To do:** move 7 report files to the capstone; fill repo About boxes and profile name/bio | [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md), [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md) |
+| 1. Portfolio: READMEs, tidy repos, pins | **Done and verified:** profile repo, display name and bio set; 3 repos pinned; About descriptions set on all 4 repos; `.gitignore` in capstone and A4; no stale or duplicate files; capstone reports carry the new dashboard link; A4 notebooks fully executed. **To do:** add repo topics (4 repos) | [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md), [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md) |
 | 2. CV projects section | Done | [`02_cv/`](02_cv) (Word and PDF) |
-| 3. LinkedIn headline and post | Text, headline and post image ready; **screenshots and post link to add** | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md), [`03_linkedin/evidence/`](03_linkedin/evidence) |
+| 3. LinkedIn headline and post | **Done:** headline and About updated, post published 14 Dec 2026; screenshots and post link in the evidence page | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md), [`03_linkedin/evidence/`](03_linkedin/evidence) |
 | 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
 | 5. Mock interview | Plan, question sheet, rubric and live notes ready; **reflection to complete after the interview** | [`05_mock_interview/`](05_mock_interview) |
 
@@ -46,12 +46,12 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | 5. Mock interview | [`05_mock_interview/`](05_mock_interview) | 20-minute plan, interviewer question sheet, scoring rubric, reflection template |
 
 ## Your action list (things only you can do)
-- [x] Profile repo created; three repos pinned; repos tidied; dashboard link updated in all text files.
-- [ ] Run `bash 06_fixes/MOVE_REPORTS_TO_CAPSTONE.sh` (moves 7 report files to the capstone; removes `reports/` here).
-- [ ] Fill the profile name and bio and each repo's About box: [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md).
+- [x] Profile repo created, name and bio set, three repos pinned, repos tidied, About descriptions set.
+- [x] Dashboard link updated everywhere; capstone reports moved to the capstone repo.
+- [x] LinkedIn headline updated and post published; evidence added.
+- [ ] Add **topics** to the four repos (gear icon next to About > Topics): lists in [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md).
+- [ ] Hold the mock interview with a peer or mentor; fill `05_mock_interview/live_notes_sheet.md`; complete `05_mock_interview/mock_interview_reflection.md`.
 - [ ] Paste [`02_cv/cv_data_analytics_projects.docx`](02_cv/cv_data_analytics_projects.docx) into your CV; optionally add A1-A3.
-- [ ] Update your LinkedIn headline (text in `03_linkedin/evidence/headline.txt`), publish the post with `post_image.png`, then add `headline.png`, `post.png` and the post link to `03_linkedin/evidence/` and `linkedin_evidence.md`.
-- [ ] Practise `04_interview/`; hold the mock interview with a peer or mentor; complete `05_mock_interview/mock_interview_reflection.md`.
 
 ## Honest-evidence rule
 Every number about the capstone, A4 and QuickNotes comes from the repositories themselves (read on 10 Dec 2026). For assignments A1-A3 (not pinned) the pack contains templates only: add only numbers that appear in your own repos, and only claim what you can explain.

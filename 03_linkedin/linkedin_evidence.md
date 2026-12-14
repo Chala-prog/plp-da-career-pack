@@ -1,37 +1,32 @@
 # LinkedIn evidence (Task 3): headline updated and post published
 
-> **STATUS: TO COMPLETE.** LinkedIn changes cannot be made from this repository, so this page is the proof. Do the two actions below, take the screenshots, save them in [`evidence/`](evidence), and fill the table. Commit and push.
+**Status: completed on 14 Dec 2026.** The headline and About section were updated, and the capstone post was published with the chart image.
 
-## Action 1: update the headline (2 minutes)
-LinkedIn > profile > pencil icon > **Headline**. Paste (220-character limit):
+**Live post:** [Open the post on LinkedIn](https://www.linkedin.com/posts/chala-wakshuma-a3b681184_dataanalytics-python-sql-activity-7538159076271181824-ArLV)
+**LinkedIn profile:** [linkedin.com/in/chala-wakshuma-a3b681184](https://www.linkedin.com/in/chala-wakshuma-a3b681184)
 
-`Junior Data Analyst | Python · SQL · pandas · RFM Segmentation · Looker Studio | Turning retail data into decisions`
+## Headline (as set on LinkedIn)
+```text
+Junior Data Analyst | Python · SQL · pandas · RFM Segmentation · Looker Studio | Turning retail data into decisions
+```
+The same text is in [`evidence/headline.txt`](evidence/headline.txt).
 
-Also: update **About** (text in `linkedin_profile_updates.md`), add the **Featured** links, and add the three **Projects**.
-
-## Action 2: publish the post (5 minutes)
-Use the text in [`linkedin_post_capstone.md`](linkedin_post_capstone.md) and attach [`capstone_chart_linkedin.png`](capstone_chart_linkedin.png). Tue-Thu morning works best.
-
-## Evidence table (fill in)
-| Item | Done on (date) | Evidence |
+## Evidence
+| Item | Date | Evidence |
 |---|---|---|
-| Headline text | ready | Junior Data Analyst | Python · SQL · pandas · RFM Segmentation · Looker Studio | Turning retail data into decisions |
-| Post image | ready | <img width="364" height="302" alt="evidence_post" src="https://github.com/user-attachments/assets/4c0b15f3-7984-46b9-b3cb-7bcbf1945c8d" />
-|
-| Headline updated on LinkedIn | [date] | <img width="500" height="257" alt="evidence_headline" src="https://github.com/user-attachments/assets/be339be6-50fd-4b5e-80fb-787cb9a90781"/>  (screenshot of the top of your profile)
-|
-| About + Featured + Projects updated | [date] | <img width="500" height="257" alt="evidence_headline" src="https://github.com/user-attachments/assets/dd802718-0de9-4bc1-a0d6-d2630cd6ff15" /> |
-|
-| Post published | [date] | Link: [(https://www.linkedin.com/posts/chala-wakshuma-a3b681184_dataanalytics-python-sql-activity-7538159076271181824-ArLV?utm_source=share&utm_medium=member_desktop&rcm=ACoAACuGnI8BGWnEBYtd94ZfKDmVuY9uHvz8QzU)] and <img width="364" height="302" alt="evidence_post" src="https://github.com/user-attachments/assets/53474f0e-c16e-49aa-ba99-2fb658ff59d7" />
-| 
-| Engagement after 48 hours | [date] | [impressions, reactions, comments, one useful comment and my reply] |
+| Headline updated on LinkedIn | 14 Dec 2026 | ![LinkedIn profile headline](https://github.com/user-attachments/assets/be339be6-50fd-4b5e-80fb-787cb9a90781) |
+| About, Featured and Projects updated | 14 Dec 2026 | ![LinkedIn About, Featured and Projects](https://github.com/user-attachments/assets/dd802718-0de9-4bc1-a0d6-d2630cd6ff15) |
+| Post published (with chart image) | 14 Dec 2026 | ![LinkedIn post](https://github.com/user-attachments/assets/53474f0e-c16e-49aa-ba99-2fb658ff59d7) |
+| Post link | 14 Dec 2026 | [Open the post](https://www.linkedin.com/posts/chala-wakshuma-a3b681184_dataanalytics-python-sql-activity-7538159076271181824-ArLV) |
 
-## How to take the screenshots
-1. Open your profile in a private window so you see what recruiters see.
-2. Screenshot the top section (photo, name, headline). Save as `evidence/headline.png`.
-3. Screenshot the published post. Save as `evidence/post.png`.
-4. Commit: `git add 03_linkedin && git commit -m "Add LinkedIn evidence" && git push`.
+**Image used in the post:** [`evidence/post_image.png`](evidence/post_image.png) ("25% of customers generate 70% of spend").
+![Image attached to the post](https://github.com/user-attachments/assets/4c0b15f3-7984-46b9-b3cb-7bcbf1945c8d)
 
-## Embed once available (uncomment after adding the files)
-<!-- ![Headline](evidence/headline.png) -->
-<!-- ![Post](evidence/post.png) -->
+**Post text:** [`linkedin_post_capstone.md`](linkedin_post_capstone.md). It leads with a surprising, honest finding (growth +1.5%, p = 0.65), gives three numbers, one recommendation, the repository and dashboard links, and ends with a question to invite comments.
+
+## How the evidence was captured
+1. Profile and post opened in a private window (what a recruiter sees).
+2. Screenshots of the top of the profile (name and headline), the About/Featured/Projects sections, and the published post.
+3. Post link copied with LinkedIn's "Copy link to post" (tracking parameters removed).
+
+*Optional update, 48 hours after posting (16 Dec 2026 onwards): add impressions, reactions and one useful comment with your reply here.*

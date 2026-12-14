@@ -1,6 +1,6 @@
 # Repo "About" boxes and profile details: paste-ready text
 
-Verified on GitHub (13 Dec 2026): **none of the four repos has an About description or topics, and the profile has no display name or bio.** Recruiters see these first, so fill them in (10 minutes, browser only).
+**Status (verified 14 Dec 2026):** About descriptions are set on all four repos and the profile has a display name and bio. **Topics are still missing on all four repos**; that is the only item left here.
 
 ## 1. Profile (https://github.com/settings/profile)
 | Field | Paste |
@@ -31,6 +31,12 @@ For "Website" tick **Use your GitHub Pages website** off and paste the link; lea
 ### Career pack: `plp-da-career-pack`
 - Description: `Junior data analyst job-search toolkit: portfolio checklist, CV projects, LinkedIn post, interview answers (technical and STAR) and mock-interview plan`
 - Topics: `data-analytics` `portfolio` `career` `interview-preparation` `cv` `linkedin`
+
+## How to add topics (2 minutes per repo)
+1. Open the repository page on GitHub.
+2. Click the **gear icon** next to **About** (right-hand side).
+3. In the **Topics** box type a topic, press **Enter**, repeat for each topic in the list above.
+4. Click **Save changes**. The topics then show as blue tags under the description.
 
 ## 3. Pin order (optional polish)
 Your pins show as capstone, QuickNotes, A4. To put A4 second: https://github.com/Chala-prog > **Customize your pins** > drag A4 above QuickNotes > **Save pins**.
