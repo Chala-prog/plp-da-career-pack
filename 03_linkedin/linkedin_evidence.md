@@ -16,10 +16,14 @@ Use the text in [`linkedin_post_capstone.md`](linkedin_post_capstone.md) and att
 | Item | Done on (date) | Evidence |
 |---|---|---|
 | Headline text | ready | `evidence/headline.txt` |
-| Post image | ready | `evidence/post_image.png` |
-| Headline updated on LinkedIn | [date] | `evidence/headline.png` (screenshot of the top of your profile) |
-| About + Featured + Projects updated | [date] | `evidence/profile_featured.png` |
-| Post published | [date] | Link: [paste the post URL: LinkedIn > post > ... > Copy link to post] and `evidence/post.png` |
+| Post image | ready | <img width="364" height="302" alt="evidence_post" src="https://github.com/user-attachments/assets/4c0b15f3-7984-46b9-b3cb-7bcbf1945c8d" />
+ |
+| Headline updated on LinkedIn | [date] | <img width="500" height="257" alt="evidence_headline" src="https://github.com/user-attachments/assets/be339be6-50fd-4b5e-80fb-787cb9a90781" />
+` (screenshot of the top of your profile) |
+| About + Featured + Projects updated | [date] | <img width="500" height="257" alt="evidence_headline" src="https://github.com/user-attachments/assets/dd802718-0de9-4bc1-a0d6-d2630cd6ff15" />
+` |
+| Post published | [date] | Link: [paste the post URL: LinkedIn > post > ... > Copy link to post](https://www.linkedin.com/posts/chala-wakshuma-a3b681184_dataanalytics-python-sql-activity-7538159076271181824-ArLV?utm_source=share&utm_medium=member_desktop&rcm=ACoAACuGnI8BGWnEBYtd94ZfKDmVuY9uHvz8QzU) and `<img width="364" height="302" alt="evidence_post" src="https://github.com/user-attachments/assets/53474f0e-c16e-49aa-ba99-2fb658ff59d7" />
+` |
 | Engagement after 48 hours | [date] | [impressions, reactions, comments, one useful comment and my reply] |
 
 ## How to take the screenshots
