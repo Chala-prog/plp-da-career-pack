@@ -1,6 +1,6 @@
 # Mock interview reflection
 
-> **STATUS: TO COMPLETE.** This file must record the real 20-minute mock interview, so it cannot be written in advance. Steps: (1) hold the interview using `mock_interview_plan.md`; (2) take notes in `live_notes_sheet.md`; (3) replace every [bracket] below, using the sentence starters; (4) delete this status box and the grey guidance; (5) commit and push. Target: 300-400 words, about 10 minutes.
+> **STATUS: TO COMPLETE ? REAL INTERVIEW REQUIRED.** This file must record the real 20-minute mock interview, so it cannot be written in advance. Steps: (1) hold the interview using `mock_interview_plan.md`; (2) take notes in `live_notes_sheet.md`; (3) replace every [bracket] below, using the sentence starters; (4) delete this status box and the grey guidance; (5) commit and push. Target: 300-400 words, about 10 minutes.
 >
 > **Checklist for a complete reflection (what an assessor looks for):**
 > - [ ] Real date, platform and interviewer name/role
