@@ -6,8 +6,8 @@
 | Field | Paste |
 |---|---|
 | Name | `Chala Wakshuma` |
-| Bio (160 characters max) | `Junior Data Analyst | Python · SQL · pandas · Data Visualisation` |
-| Location | your city and country |
+| Bio (160 characters max) |`Junior Data Analyst | Python · SQL · pandas · Data Visualisation` |
+| Location | `Adama, Ethiopia` |
 | Website / social | `https://www.linkedin.com/in/chala-wakshuma-a3b681184` |
 Click **Update profile**. Check https://github.com/Chala-prog in a private window: your name and bio now appear above the README.
 
