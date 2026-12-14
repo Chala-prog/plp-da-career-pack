@@ -12,7 +12,7 @@
 | `reports/` folder in the career pack | **Done** | Folder removed; files moved to the capstone |
 | Capstone PDFs, slides, Excel carry the new dashboard link | **Done** | Verified: PDFs show `qc5gYRzlBsY` |
 | Repo About descriptions (4 repos) | **Done** | Set on all four repos |
-| Repo topics (4 repos) | **To do** | `01_portfolio/repo_about_boxes.md` (paste-ready lists) |
+| Repo topics (4 repos) | **Done** | Set via GitHub repository settings; verified on 14 Dec 2026 |
 | Profile display name and bio | **Done** | Shown on the profile page |
 | LinkedIn headline and post (proof) | **Done** | `03_linkedin/linkedin_evidence.md`: screenshots and live post link |
 | Mock interview and reflection | **To do** (must describe a real interview) | `05_mock_interview/` |
@@ -45,7 +45,7 @@ Open each repository on GitHub and tick every box. Use `assignment_readme_templa
 - Topics: `data-analytics` `python` `sql` `pandas` `rfm-analysis` `customer-segmentation` `looker-studio` `sqlite`
 
 ## B. Pinned repositories (decided)
-**Pinned:** (1) capstone, (2) `plp-da-a4-student-eda-and-board-report`, (3) `quicknotes-system-design`. Order them in that sequence. See `pinned_repos_review.md` for the fixes each repo still needs, and `quicknotes_README_improved.md` for a drop-in README.
+**Pinned:** (1) capstone, (2) `quicknotes-system-design`, (3) `plp-da-a4-student-eda-and-board-report`. Order them in that sequence. See `pinned_repos_review.md` for the fixes each repo still needs, and `quicknotes_README_improved.md` for a drop-in README.
 
 ### How the choice was scored (use for any future swap)
 To change pins: https://github.com/Chala-prog > **Customize your pins** > tick up to 6 > drag to order. Score each candidate out of 5:
@@ -64,7 +64,7 @@ To change pins: https://github.com/Chala-prog > **Customize your pins** > tick u
 - [x] `plp-da-career-pack` public with this pack's contents
 - [x] No empty or unfinished repos pinned (3 pinned, all complete)
 - [x] Repo About descriptions (4 repos)
-- [ ] Repo topics (4 repos): see `repo_about_boxes.md`
+- [x] Repo topics (4 repos): set and verified
 
 ## D. Final test (do this last)
 Open your profile in a **private/incognito window** (what a recruiter sees). Can someone understand who you are, what you built and where to click in 30 seconds? Click every link.
