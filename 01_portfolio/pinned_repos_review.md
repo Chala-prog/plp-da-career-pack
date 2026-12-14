@@ -19,7 +19,7 @@ Pinned: **Capstone**, **A4 Student EDA & Board Report**, **QuickNotes System Des
 README rewritten, the three root duplicates removed, "Design at a glance" block added and checked against the docs (4 tables, 8 endpoints, 200,000 DAU, about 40 / 200 reads per second, 180 GB/year). Only the About box is left; a screenshot (`docs/screenshot.png`) is optional.
 
 ## D. Profile repo: done
-`Chala-prog/Chala-prog` is live. Still to do on the profile itself: display name and bio.
+`Chala-prog/Chala-prog` is live. Display name and professional bio are set.
 
 ## E. An honest note on the mix of pins
 QuickNotes is a software-design project and an analyst hiring manager will read it less closely than your analytics work. The CV frames it as SQL schema design, indexing, API and load-estimation thinking. If one of A1-A3 is a SQL, statistics or dashboard project, it may serve the third pin better; keep QuickNotes if you also want to show breadth. Your call.
