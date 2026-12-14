@@ -15,7 +15,7 @@ Use the text in [`linkedin_post_capstone.md`](linkedin_post_capstone.md) and att
 ## Evidence table (fill in)
 | Item | Done on (date) | Evidence |
 |---|---|---|
-| Headline text | ready | `evidence/headline.txt` |
+| Headline text | ready | Junior Data Analyst | Python · SQL · pandas · RFM Segmentation · Looker Studio | Turning retail data into decisions |
 | Post image | ready | <img width="364" height="302" alt="evidence_post" src="https://github.com/user-attachments/assets/4c0b15f3-7984-46b9-b3cb-7bcbf1945c8d" />
  |
 | Headline updated on LinkedIn | [date] | <img width="500" height="257" alt="evidence_headline" src="https://github.com/user-attachments/assets/be339be6-50fd-4b5e-80fb-787cb9a90781" /> (screenshot of the top of your profile) |
