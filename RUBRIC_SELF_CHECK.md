@@ -22,6 +22,7 @@ Use the real interview only: an invented reflection is easy to spot and would co
 
 ## Quick verification list (run in a private window before submitting)
 - [x] https://github.com/Chala-prog shows name, bio, README and 3 pinned repos
+- [x] Each pinned repo shows an About description and topics (checked 14 Dec)
 ,1)
 - [x] Capstone PDFs and Excel carry `https://datastudio.google.com/s/qc5gYRzlBsY` (checked 14 Dec)
 - [x] `linkedin_evidence.md` has the headline and post screenshots and the post URL
