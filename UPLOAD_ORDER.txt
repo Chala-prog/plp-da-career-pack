@@ -1,0 +1,11 @@
+Career pack v6 (delta): only changed or new files. Do these in order, in your terminal (Git Bash / MSYS2):
+
+cd ~/plp-da-career-pack
+git pull
+# extract career-pack-v6-delta.zip into this folder and choose "Replace"
+git add -A
+git commit -m "Career pack v6: rubric self-check, About-box text, CV PDF, status update"
+DRY_RUN=1 bash 06_fixes/MOVE_REPORTS_TO_CAPSTONE.sh      # preview: changes nothing
+bash 06_fixes/MOVE_REPORTS_TO_CAPSTONE.sh                # moves 7 files to the capstone, removes reports/ here, pushes both
+
+Then: fill About boxes + profile name/bio (01_portfolio/repo_about_boxes.md), LinkedIn proof, mock interview reflection.

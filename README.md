@@ -25,16 +25,16 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | **Be trusted with data** | Six-dimension audit and a cleaning log where every raw row is accounted for; privacy statement; honest limitations; a mistake I caught and corrected |
 | **Explain it simply** | [90-second plain-language walkthrough](04_interview/hiring_manager_lens.md), two-page executive summary, one-page board report, and a [number-to-code map](04_interview/number_to_code_map.md) showing the file behind every CV figure |
 
-## Status board (verified on GitHub, 11 Dec 2026)
+## Status board (verified on GitHub, 13 Dec 2026)
 | Task | Status | Where |
 |---|---|---|
-| 1. Portfolio: READMEs, pins | **Done and verified:** profile repo live; `.gitignore` in capstone and A4; capstone stale files removed; QuickNotes README rewritten; A4 notebooks are fully executed (see note below). **Left:** A4 duplicate file and dashboard link; QuickNotes duplicate docs and design block; duplicates in this repo; dashboard link update (new share link) in capstone and profile | [`06_fixes/`](06_fixes), [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md) |
-| 2. CV projects section | Done | [`02_cv/`](02_cv) |
+| 1. Portfolio: READMEs, tidy repos, pins | **Done and verified:** profile repo live; 3 repos pinned; `.gitignore` in capstone and A4; no stale or duplicate files; A4 notebooks fully executed. **To do:** move 7 report files to the capstone; fill repo About boxes and profile name/bio | [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md), [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md) |
+| 2. CV projects section | Done | [`02_cv/`](02_cv) (Word and PDF) |
 | 3. LinkedIn headline and post | Text, headline and post image ready; **screenshots and post link to add** | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md), [`03_linkedin/evidence/`](03_linkedin/evidence) |
 | 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
 | 5. Mock interview | Plan, question sheet, rubric and live notes ready; **reflection to complete after the interview** | [`05_mock_interview/`](05_mock_interview) |
 
-*Note on A4 notebooks:* an earlier note here said their outputs were incomplete. That was a miscount. Re-running both notebooks gives the same result: 11 of 16 and 3 of 9 code cells have saved output; the rest are chart-saving and calculation cells that write images to `figures/` and print nothing. No re-run is needed.
+**Rubric self-check (points, evidence, gaps):** [`RUBRIC_SELF_CHECK.md`](RUBRIC_SELF_CHECK.md)
 
 ## What is in this repository
 | Task | Folder / file | What it contains |
@@ -46,14 +46,12 @@ A senior analyst reviewing junior candidates looks for three things: **frame the
 | 5. Mock interview | [`05_mock_interview/`](05_mock_interview) | 20-minute plan, interviewer question sheet, scoring rubric, reflection template |
 
 ## Your action list (things only you can do)
-- [x] Profile repo `Chala-prog/Chala-prog` created and README published.
-- [x] Dashboard link updated to https://datastudio.google.com/s/qc5gYRzlBsY (this pack; capstone and profile via the script and `capstone_dashboard_link_update.zip`).
-- [ ] Run `DRY_RUN=1 bash 06_fixes/apply_fixes.sh`, then `bash 06_fixes/apply_fixes.sh` (Git Bash; no Python needed; full guide: `06_fixes/HOW_TO_RUN_APPLY_FIXES.md`), or follow `06_fixes/MANUAL_CLEANUP_NO_TERMINAL.md`.
-- [ ] Upload `capstone_dashboard_link_update.zip` contents to the capstone repo (PDFs, slides and Excel embed the link).
-- [ ] Fill each pinned repo's About description and topics; verify pins in a private window.
-- [ ] Paste `02_cv/cv_data_analytics_projects.docx` into your CV; optionally add A1-A3.
-- [ ] Update your LinkedIn headline (text in `03_linkedin/evidence/headline.txt`) and publish the post; add screenshots and the post link to `03_linkedin/linkedin_evidence.md`.
-- [ ] Practise `04_interview/`; hold the mock interview; complete `05_mock_interview/mock_interview_reflection.md`.
+- [x] Profile repo created; three repos pinned; repos tidied; dashboard link updated in all text files.
+- [ ] Run `bash 06_fixes/MOVE_REPORTS_TO_CAPSTONE.sh` (moves 7 report files to the capstone; removes `reports/` here).
+- [ ] Fill the profile name and bio and each repo's About box: [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md).
+- [ ] Paste [`02_cv/cv_data_analytics_projects.docx`](02_cv/cv_data_analytics_projects.docx) into your CV; optionally add A1-A3.
+- [ ] Update your LinkedIn headline (text in `03_linkedin/evidence/headline.txt`), publish the post with `post_image.png`, then add `headline.png`, `post.png` and the post link to `03_linkedin/evidence/` and `linkedin_evidence.md`.
+- [ ] Practise `04_interview/`; hold the mock interview with a peer or mentor; complete `05_mock_interview/mock_interview_reflection.md`.
 
 ## Honest-evidence rule
 Every number about the capstone, A4 and QuickNotes comes from the repositories themselves (read on 10 Dec 2026). For assignments A1-A3 (not pinned) the pack contains templates only: add only numbers that appear in your own repos, and only claim what you can explain.
@@ -61,7 +59,7 @@ Every number about the capstone, A4 and QuickNotes comes from the repositories t
 ## Repository structure
 ```
 README.md
-01_portfolio/    portfolio_checklist.md, pinned_repos_review.md, assignment_readme_template.md, github_profile_README.md
+01_portfolio/    portfolio_checklist.md, pinned_repos_review.md, repo_about_boxes.md, assignment_readme_template.md, github_profile_README.md
 02_cv/           cv_data_analytics_projects.docx / .md
 03_linkedin/     linkedin_profile_updates.md, linkedin_post_capstone.md, linkedin_evidence.md, capstone_chart_linkedin.png, evidence/
 04_interview/    README.md (answers at a glance), technical_answers.md, hiring_manager_lens.md, number_to_code_map.md, behavioural_star_answers.md, sql_examples.sql

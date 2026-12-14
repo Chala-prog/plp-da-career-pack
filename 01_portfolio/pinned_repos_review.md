@@ -1,33 +1,25 @@
-# Review of your three pinned repositories (re-checked on GitHub, 11 Dec 2026)
+# Review of your three pinned repositories (re-checked on GitHub, 13 Dec 2026)
 
 Pinned: **Capstone**, **A4 Student EDA & Board Report**, **QuickNotes System Design**.
 
 ## Scorecard
 | Repo | Clear title + one-liner | Result with a number | Picture | Runs from clean clone | `.gitignore` | Verdict |
 |---|---|---|---|---|---|---|
-| Capstone | yes | yes (+1.5%, 25% = 70%, 344 customers) | yes | yes (`python run_all.py`) | **done** (blocks raw data, database, salt: tested) | Strong; remove stale files |
-| A4 Student EDA & Board Report | yes | yes (r = 0.70, KES 71.8M, 85% from two products) | yes | yes | **done** | Strong; 2 small fixes left |
-| QuickNotes | yes | partly (numbers are in `docs/`, not on the README's first screen) | no | **yes**: README now has run steps | n/a (no generated files) | Good; 3 small improvements left |
+| Capstone | yes | yes (+1.5%, 25% = 70%, 344 customers) | yes | yes (`python run_all.py`) | **done** (blocks raw data, database, salt: tested) | Strong; move report files |
+| A4 Student EDA & Board Report | yes | yes (r = 0.70, KES 71.8M, 85% from two products) | yes | yes | **done** | Strong |
+| QuickNotes | yes | partly (numbers are in `docs/`, not on the README's first screen) | no | **yes**: README now has run steps | n/a (no generated files) | Good |
 
-## A. Capstone: what is left
-`.gitignore` is in and correct, and all stale files are gone. The only remaining item is the **dashboard link**: the new share link is `https://datastudio.google.com/s/qc5gYRzlBsY`; it must replace the old one in the README, executive summary, slides, visual report and Excel (`capstone_dashboard_link_update.zip` has all of them).
+## A. Capstone: done except the report files
+`.gitignore`, stale-file clean-up and the new dashboard link in all text files are done. The 7 report files with the new link (PDF, slides, Excel, image) are in the career pack's `reports/` folder by mistake; `06_fixes/MOVE_REPORTS_TO_CAPSTONE.sh` moves them to the capstone.
 
-## B. A4: what is left
-1. Delete the duplicate file `check_repo (1).py` (keep `check_repo.py`).
-2. Add the live dashboard link to the README (it is only in `dashboard.md`): `**Live dashboard:** https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd`
-3. ~~Re-run the notebooks~~ **Not needed (verified 11 Dec):** 11 of 16 and 3 of 9 code cells have saved output; the other cells save charts to `figures/` and print nothing. (An earlier version of this review miscounted cells.)
-4. Fill the About box (topics: `exploratory-data-analysis` `python` `pandas` `data-storytelling` `looker-studio`).
+## B. A4: done
+`.gitignore` added, `check_repo (1).py` removed, live dashboard link in the README. Notebooks are fully executed (11/16 and 3/9 code cells have output; the rest save charts to `figures/`). Only the About box is left (`repo_about_boxes.md`).
 
-## C. QuickNotes: what is left (the README rewrite is done)
-Done by you: run instructions, the note that JSONPlaceholder does not save data, project structure, links to the three design documents, a "What I Learned" section.
-Still to do:
-1. **Delete the three duplicate files in the repo root** (`api-design.md`, `architecture.md`, `data-model.md`); they are byte-for-byte copies of the ones in `docs/` and will drift apart.
-2. **Add a "Design at a glance" block** with the key numbers near the top of the README (`06_fixes/quicknotes-system-design/README_insert.md`): recruiters read the README, not `docs/`.
-3. Optional: screenshot of the running app saved as `docs/screenshot.png`.
-All facts in the insert block were checked against the current documents: 4 tables; 8 endpoints; 200,000 DAU; about 40 / 200 reads per second; 180 GB/year.
+## C. QuickNotes: done
+README rewritten, the three root duplicates removed, "Design at a glance" block added and checked against the docs (4 tables, 8 endpoints, 200,000 DAU, about 40 / 200 reads per second, 180 GB/year). Only the About box is left; a screenshot (`docs/screenshot.png`) is optional.
 
-## D. Profile repo
-**Done (11 Dec 2026):** `Chala-prog/Chala-prog` exists and its README is identical to `06_fixes/Chala-prog/README.md`. Remaining: pin the three repos and check the profile in a private window.
+## D. Profile repo: done
+`Chala-prog/Chala-prog` is live. Still to do on the profile itself: display name and bio.
 
 ## E. An honest note on the mix of pins
 QuickNotes is a software-design project and an analyst hiring manager will read it less closely than your analytics work. The CV frames it as SQL schema design, indexing, API and load-estimation thinking. If one of A1-A3 is a SQL, statistics or dashboard project, it may serve the third pin better; keep QuickNotes if you also want to show breadth. Your call.
