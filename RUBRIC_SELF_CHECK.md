@@ -1,10 +1,10 @@
 # Rubric self-check: Assignment 6B, Junior Data Analyst Career Pack
 
-Verified against GitHub on **14 Dec 2026** (repos cloned and profile page read). "Evidence" links are in this repository unless stated. Honest summary: four criteria are fully evidenced. **10 of 100 points (the mock-interview reflection) depend on one thing only you can do:** hold a real interview and write it up.
+Verified against GitHub on **14 Dec 2026** (repos cloned and profile page read). "Evidence" links are in this repository unless stated. Honest summary: four criteria are fully evidenced. **10 of 100 points (the mock-interview reflection) depend on one thing only you can do:** hold a real interview and write it up. After the topic and profile fixes, the repository evidence supports 90 of 100 points.
 
 | Criterion (points) | Evidence | Status | Gap |
 |---|---|---|---|
-| **Portfolio quality (30)**: organised repos, clear READMEs, pinned best work | 3 repos pinned (capstone, QuickNotes, A4); profile README, display name and bio set; About descriptions set on all 4 repos; `.gitignore` in capstone and A4; no stale/duplicate files; capstone reports carry the new dashboard link; A4 notebooks fully executed; checklist in [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md) | **Done** except one polish item | Add **topics** to the 4 repos ([`repo_about_boxes.md`](01_portfolio/repo_about_boxes.md)) |
+| **Portfolio quality (30)**: organised repos, clear READMEs, pinned best work | 3 repos pinned (capstone, QuickNotes, A4); profile README, display name and bio set; About descriptions and topics set on all 4 repos; `.gitignore` in capstone and A4; no stale/duplicate files; capstone reports carry the new dashboard link; A4 notebooks fully executed; checklist in [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md) | **Done** | none |
 | **CV project section (25)**: achievement bullets, tools, quantified results | [`02_cv/cv_data_analytics_projects.pdf`](02_cv/cv_data_analytics_projects.pdf) / `.docx` / `.md`: 3 projects, 6 bullets, every number traceable in [`04_interview/number_to_code_map.md`](04_interview/number_to_code_map.md) | **Done** | none (optional: add A1-A3) |
 | **LinkedIn presence (15)**: professional headline, clear and engaging post | [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md): headline screenshot, About/Featured/Projects screenshot, post screenshot and the live post link (published 14 Dec 2026); headline in [`evidence/headline.txt`](03_linkedin/evidence/headline.txt); post text in [`linkedin_post_capstone.md`](03_linkedin/linkedin_post_capstone.md) | **Done** | optional: add 48-hour engagement figures |
 | **Interview preparation (20)**: accurate technical answers, well-structured STAR | [`04_interview/README.md`](04_interview/README.md): 5 technical answers, 2 STAR stories, runnable [`sql_examples.sql`](04_interview/sql_examples.sql), hiring-manager lens with the senior-analyst insight | **Done** (graded as complete in attempt 2) | none |
@@ -25,4 +25,4 @@ Use the real interview only: an invented reflection is easy to spot and would co
 - [x] Each pinned repo shows an About description (checked 14 Dec); [ ] topics still to add
 - [x] Capstone PDFs and Excel carry `https://datastudio.google.com/s/qc5gYRzlBsY` (checked 14 Dec)
 - [x] `linkedin_evidence.md` has the headline and post screenshots and the post URL
-- [ ] `05_mock_interview/mock_interview_reflection.md` has no "[bracket]" placeholders or status box
+- [ ] `05_mock_interview/mock_interview_reflection.md` has no "[bracket]" placeholders or status box (requires a real mock interview)
