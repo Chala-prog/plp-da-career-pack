@@ -4,21 +4,21 @@
 
 ## Headline
 
-**Junior Data Analyst | Python ? SQL ? pandas ? Data Visualisation | Turning data into clear business decisions**
+**Junior Data Analyst | Python · SQL · pandas · Data Visualisation | Turning data into clear business decisions**
 
 ## About
 
-I?m a junior data analyst who turns messy data into clear, practical answers for business questions.
+I’m a junior data analyst who turns messy data into clear, practical answers for business questions.
 
-For my retail and e-commerce capstone, I analysed 1.07 million transaction lines using Python, pandas and SQL. I reconciled the data, segmented 5,851 customers, and found that 25% of customers generated 70% of spend. I also identified 344 high-value customers whose annual spend had fallen from ?951k to ?179k. Revenue was up 1.5% year on year, but the change was not statistically significant (p = 0.65), so I recommended a targeted win-back campaign with a hold-out group rather than claiming growth or proposing a blanket discount.
+For my retail and e-commerce capstone, I analysed 1.07 million transaction lines using Python, pandas and SQL. I reconciled the data, segmented 5,851 customers, and found that 25% of customers generated 70% of spend. I also identified 344 high-value customers whose annual spend had fallen from £951k to £179k. Revenue was up 1.5% year on year, but the change was not statistically significant (p = 0.65), so I recommended a targeted win-back campaign with a hold-out group rather than claiming growth or proposing a blanket discount.
 
-I?ve also analysed student performance to identify factors associated with outcomes, built a one-page retail board report, and created a system-design exercise for a notes service. The QuickNotes project is a design/API-client demonstration, not a deployed production service; its JSONPlaceholder demo does not persist created notes.
+I’ve also analysed student performance to identify factors associated with outcomes, built a one-page retail board report, and created a system-design exercise for a notes service. The QuickNotes project is a design/API-client demonstration, not a deployed production service; its JSONPlaceholder demo does not persist created notes.
 
 My approach is to frame the business question first, document data-quality decisions, state limitations clearly, and make results traceable to the analysis.
 
-**Tools:** Python (pandas, NumPy, SciPy, Matplotlib) ? SQL (SQLite, PostgreSQL) ? Looker Studio ? Excel ? Git/GitHub
+**Tools:** Python (pandas, NumPy, SciPy, Matplotlib) · SQL (SQLite, PostgreSQL) · Looker Studio · Excel · Git/GitHub
 
-**Portfolio:** My GitHub profile and project repositories are the current portfolio hub; a standalone portfolio website is not live yet. [GitHub profile](https://github.com/Chala-prog) ? [Career pack](https://github.com/Chala-prog/plp-da-career-pack)
+**Portfolio:** My GitHub profile and project repositories are the current portfolio hub; a standalone portfolio website is not live yet. [GitHub profile](https://github.com/Chala-prog) · [Career pack](https://github.com/Chala-prog/plp-da-career-pack)
 
 Open to junior data analyst opportunities.
 
@@ -29,7 +29,7 @@ Add each as a separate LinkedIn **Project** entry. Use the repository URL in the
 ### Retail & E-commerce Performance Capstone
 **URL:** https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma
 
-Analysed 1.07M transaction lines using Python, pandas and SQL to support a promotion-targeting decision. RFM analysis showed that 25% of 5,851 customers generated 70% of spend and identified 344 high-value customers whose annual spend fell from ?951k to ?179k. Revenue growth was +1.5% and not statistically significant (p = 0.65); recommended a targeted win-back campaign with a hold-out group. Delivered a Looker Studio dashboard and Excel summary. Customer IDs are pseudonymised in the analysis outputs.
+Analysed 1.07M transaction lines using Python, pandas and SQL to support a promotion-targeting decision. RFM analysis showed that 25% of 5,851 customers generated 70% of spend and identified 344 high-value customers whose annual spend fell from £951k to £179k. Revenue growth was +1.5% and not statistically significant (p = 0.65); recommended a targeted win-back campaign with a hold-out group. Delivered a Looker Studio dashboard and Excel summary. Customer IDs are pseudonymised in the analysis outputs.
 
 **Skills:** Python, SQL, pandas, Customer Segmentation, Data Analysis, Looker Studio, Excel, Statistics
 
@@ -58,7 +58,7 @@ Designed a PostgreSQL data model, REST API specification and capacity estimate f
 
 ## Skills to prioritize
 
-Pin these three first: **Python ? SQL ? Data Analysis**. Other relevant skills: pandas, Data Cleaning, Exploratory Data Analysis, Statistics, Data Visualisation, Microsoft Excel, Looker Studio, Git/GitHub, PostgreSQL, REST APIs.
+Pin these three first: **Python · SQL · Data Analysis**. Other relevant skills: pandas, Data Cleaning, Exploratory Data Analysis, Statistics, Data Visualisation, Microsoft Excel, Looker Studio, Git/GitHub, PostgreSQL, REST APIs.
 
 ## Before publishing
 
