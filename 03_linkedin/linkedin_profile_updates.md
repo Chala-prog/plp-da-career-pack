@@ -2,6 +2,8 @@
 
 **Current situation (15 Dec 2026):** The portfolio website is live: [Junior Data Analyst Portfolio](https://chala-prog.github.io/plp-da-career-pack/). Use it as the primary portfolio link, with GitHub and project repositories for code and supporting detail. The headline, About section and post have prior evidence. As of 15 Dec, the LinkedIn Projects entries were being refreshed; the live Projects section has not been re-verified. Compare the entries below with your profile and edit existing entries rather than adding duplicates.
 
+**LinkedIn profile:** [Chala Wakshuma](https://www.linkedin.com/in/chala-wakshuma-a3b681184)
+
 ## Headline (last verified 14 Dec 2026)
 
 **Junior Data Analyst | Python · SQL · pandas · RFM Segmentation · Looker Studio | Turning retail data into decisions**
