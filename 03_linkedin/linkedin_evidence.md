@@ -1,6 +1,6 @@
 # LinkedIn evidence (Task 3): headline updated and post published
 
-**Evidence snapshot: 14 Dec 2026.** The headline and About section were updated, and the capstone post was published with the chart image. On 15 Dec 2026, Chala reported that he is refreshing the LinkedIn Projects entries; the current live Projects section has not been re-verified. Use [`linkedin_profile_updates.md`](linkedin_profile_updates.md) for paste-ready project descriptions. A standalone portfolio website is not live yet; use the public GitHub profile and repositories as the current portfolio hub.
+**Evidence snapshot: 14 Dec 2026; portfolio status checked 15 Dec 2026.** The headline and About section were updated, and the capstone post was published with the chart image. The [Junior Data Analyst Portfolio](https://chala-prog.github.io/plp-da-career-pack/) is now live and links to the GitHub projects and LinkedIn profile. On 15 Dec 2026, Chala reported refreshing the LinkedIn Projects entries; the current live Projects and Featured sections have not been re-verified. Use [`linkedin_profile_updates.md`](linkedin_profile_updates.md) to add the live portfolio to Featured and keep repository links on project entries.
 
 **Live post:** [Open the post on LinkedIn](https://www.linkedin.com/posts/chala-wakshuma-a3b681184_dataanalytics-python-sql-activity-7538159076271181824-ArLV)
 **LinkedIn profile:** [linkedin.com/in/chala-wakshuma-a3b681184](https://www.linkedin.com/in/chala-wakshuma-a3b681184)
