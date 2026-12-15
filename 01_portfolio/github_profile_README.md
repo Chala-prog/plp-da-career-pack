@@ -13,7 +13,7 @@ I turn messy data into decisions: clean it, analyse it with SQL and Python, and 
 | **[Student EDA & Duka Board Report (A4)](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report)** | Analysed 1,200 students; study hours were most strongly associated with scores (r = 0.70). Also built a one-page board report and dashboard for 1,000 Duka orders worth KES 71.8M | Python, pandas, SciPy, Matplotlib, Looker Studio |
 | **[QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design)** | Designed the data model, REST API and architecture for a notes service for a 1M-user design scenario; built a JavaScript demo client; JSONPlaceholder does not persist created notes | PostgreSQL, SQL schema design, REST, JavaScript |
 
-[Live portfolio website](https://chala-prog.github.io/plp-da-career-pack/) ? [LinkedIn](https://www.linkedin.com/in/chala-wakshuma-a3b681184) ? [GitHub profile](https://github.com/Chala-prog)
+[Live portfolio website](https://chala-prog.github.io/plp-da-career-pack/) · [LinkedIn](https://www.linkedin.com/in/chala-wakshuma-a3b681184) · [GitHub profile](https://github.com/Chala-prog)
 
 ## Skills
 Python (pandas, NumPy, SciPy, Matplotlib) · SQL (JOINs, window functions, CTEs, schema design) · Statistics (hypothesis tests, confidence intervals) · Data cleaning and quality audits · Looker Studio · Excel · Git/GitHub
