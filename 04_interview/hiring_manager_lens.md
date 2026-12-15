@@ -47,3 +47,7 @@ A hiring manager may point at any figure on your CV. [`number_to_code_map.md`](n
 - [ ] I can say, without jargon, what I found and what I recommend
 - [ ] I can open the file that produces any CV number
 - [ ] I can name two limitations and one mistake I caught
+
+## Closing note
+
+> Congratulations on reaching the end of the programme. Six weeks ago many of you had never written a line of code. Now you can take raw, messy data and turn it into decisions. Keep practising, keep building and keep sharing your work. Africa's digital economy needs exactly the skills you now have.
