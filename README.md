@@ -1,8 +1,8 @@
 # plp-da-career-pack: Data Analytics Job-Search Toolkit
 
-**Owner:** Chala Wakshuma | GitHub: [@Chala-prog](https://github.com/Chala-prog) | LinkedIn: [linkedin.com/in/chala-wakshuma-a3b681184](https://www.linkedin.com/in/chala-wakshuma-a3b681184)
+**Owner:** Chala Wakshuma | GitHub: [@Chala-prog](https://github.com/Chala-prog) | LinkedIn: [linkedin.com/in/chala-wakshuma-a3b681184](https://www.linkedin.com/in/chala-wakshuma-a3b681184) | Portfolio: [Junior Data Analyst Portfolio](https://chala-prog.github.io/plp-da-career-pack/)
 
-A job-search toolkit that turns six weeks of data-analytics work into evidence employers can find and understand. A standalone portfolio website is not live yet; use the [public GitHub profile](https://github.com/Chala-prog) and its pinned repositories as the current portfolio hub. The headline project is the capstone: **[Retail & E-commerce Performance](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma)** ([live dashboard](https://datastudio.google.com/s/qc5gYRzlBsY)), an analysis of 1.07M retail transactions showing that 25% of customers generate 70% of spend and that 344 high-value customers had lapsed (£951k → £179k a year).
+A job-search toolkit that turns six weeks of data-analytics work into evidence employers can find and understand. The [Junior Data Analyst Portfolio](https://chala-prog.github.io/plp-da-career-pack/) is live; use this repository for supporting materials, interview preparation and evidence. The headline project is the capstone: **[Retail & E-commerce Performance](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma)** ([live dashboard](https://datastudio.google.com/s/qc5gYRzlBsY)), an analysis of 1.07M retail transactions showing that 25% of customers generate 70% of spend and that 344 high-value customers had lapsed (?951k ? ?179k a year).
 
 ## Pinned projects (evidence base)
 | Pin | Repository | Headline evidence |
@@ -29,7 +29,7 @@ A job-search toolkit that turns six weeks of data-analytics work into evidence e
 |---|---|---|
 | 1. Portfolio: READMEs, tidy repos, pins | **Done and verified:** profile repo, display name and bio set; 3 repos pinned; About descriptions set on all 4 repos; `.gitignore` in capstone and A4; no stale or duplicate files; capstone reports carry the new dashboard link; A4 notebooks fully executed. Repository descriptions and topics are set on all four repos | [`01_portfolio/portfolio_checklist.md`](01_portfolio/portfolio_checklist.md), [`01_portfolio/repo_about_boxes.md`](01_portfolio/repo_about_boxes.md) |
 | 2. CV projects section | Done | [`02_cv/`](02_cv) (Word and PDF) |
-| 3. LinkedIn profile and projects | Headline, About and post have prior evidence; project entries are currently being refreshed. No standalone portfolio website yet; GitHub profile is the current portfolio hub | [`03_linkedin/linkedin_profile_updates.md`](03_linkedin/linkedin_profile_updates.md), [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md) |
+| 3. LinkedIn profile and projects | Headline, About and post have prior evidence; Projects entries are being refreshed and the live section remains unverified. The portfolio website is live; add it to LinkedIn Featured and retain repository links on project entries | [`03_linkedin/linkedin_profile_updates.md`](03_linkedin/linkedin_profile_updates.md), [`03_linkedin/linkedin_evidence.md`](03_linkedin/linkedin_evidence.md) |
 | 4. Interview answers | Done: 5 technical, 2 STAR, SQL examples | [`04_interview/README.md`](04_interview/README.md) |
 | 5. Mock interview | Plan, question sheet, rubric and live notes ready; **reflection to complete after the interview** | [`05_mock_interview/`](05_mock_interview) |
 
@@ -48,7 +48,7 @@ A job-search toolkit that turns six weeks of data-analytics work into evidence e
 - [x] Profile repo created, name and bio set, three repos pinned, repos tidied, About descriptions set.
 - [x] Dashboard link updated everywhere; capstone reports moved to the capstone repo.
 - [x] LinkedIn headline and post have evidence.
-- [ ] Refresh LinkedIn Projects entries using [`03_linkedin/linkedin_profile_updates.md`](03_linkedin/linkedin_profile_updates.md); use GitHub links until a standalone portfolio website is published.
+- [ ] Verify and refresh LinkedIn Projects entries using [`03_linkedin/linkedin_profile_updates.md`](03_linkedin/linkedin_profile_updates.md); add the [live portfolio](https://chala-prog.github.io/plp-da-career-pack/) to Featured and keep each project linked to its repository.
 - [x] Add topics and descriptions to the four portfolio repos.
 - [ ] Hold the mock interview with a peer or mentor; fill `05_mock_interview/live_notes_sheet.md`; complete `05_mock_interview/mock_interview_reflection.md`.
 - [ ] Paste [`02_cv/cv_data_analytics_projects.docx`](02_cv/cv_data_analytics_projects.docx) into your CV; optionally add A1-A3.
