@@ -1,10 +1,10 @@
-# LinkedIn profile and project copy (portfolio website not live yet)
+# LinkedIn profile and project copy
 
-**Current situation (15 Dec 2026):** There is no separate personal portfolio website to link yet. Use the public GitHub profile and the individual project repositories as the portfolio hub. The LinkedIn headline and post have prior evidence, but the Projects section is being refreshed; paste and verify the entries below yourself.
+**Current situation (15 Dec 2026):** The portfolio website is live: [Junior Data Analyst Portfolio](https://chala-prog.github.io/plp-da-career-pack/). Use it as the primary portfolio link, with GitHub and project repositories for code and supporting detail. The headline, About section and post have prior evidence. As of 15 Dec, the LinkedIn Projects entries were being refreshed; the live Projects section has not been re-verified. Compare the entries below with your profile and edit existing entries rather than adding duplicates.
 
-## Headline
+## Headline (last verified 14 Dec 2026)
 
-**Junior Data Analyst | Python · SQL · pandas · Data Visualisation | Turning data into clear business decisions**
+**Junior Data Analyst | Python · SQL · pandas · RFM Segmentation · Looker Studio | Turning retail data into decisions**
 
 ## About
 
@@ -18,13 +18,13 @@ My approach is to frame the business question first, document data-quality decis
 
 **Tools:** Python (pandas, NumPy, SciPy, Matplotlib) · SQL (SQLite, PostgreSQL) · Looker Studio · Excel · Git/GitHub
 
-**Portfolio:** My GitHub profile and project repositories are the current portfolio hub; a standalone portfolio website is not live yet. [GitHub profile](https://github.com/Chala-prog) · [Career pack](https://github.com/Chala-prog/plp-da-career-pack)
+**Portfolio:** View my [Junior Data Analyst Portfolio](https://chala-prog.github.io/plp-da-career-pack/), including selected projects and dashboards. Browse the [GitHub profile](https://github.com/Chala-prog) for source code and project details.
 
 Open to junior data analyst opportunities.
 
 ## Projects to add on LinkedIn
 
-Add each as a separate LinkedIn **Project** entry. Use the repository URL in the Project URL field.
+Add each as a separate LinkedIn **Project** entry. Use the repository URL in the Project URL field. The live Projects section has not been re-verified; update existing entries rather than duplicating them.
 
 ### Retail & E-commerce Performance Capstone
 **URL:** https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma
@@ -49,20 +49,22 @@ Designed a PostgreSQL data model, REST API specification and capacity estimate f
 
 ## Featured links
 
-1. [GitHub profile / project hub](https://github.com/Chala-prog)
-2. [Retail capstone repository](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma)
-3. [Retail capstone dashboard](https://datastudio.google.com/s/qc5gYRzlBsY)
-4. [Student EDA & Duka Board Report](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report)
-5. [Duka dashboard](https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd)
-6. [QuickNotes design exercise](https://github.com/Chala-prog/quicknotes-system-design)
+1. [Junior Data Analyst Portfolio](https://chala-prog.github.io/plp-da-career-pack/)
+2. [GitHub profile / project hub](https://github.com/Chala-prog)
+3. [Retail capstone repository](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma)
+4. [Retail capstone dashboard](https://datastudio.google.com/s/qc5gYRzlBsY)
+5. [Student EDA & Duka Board Report](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report)
+6. [Duka dashboard](https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd)
+7. [QuickNotes design exercise](https://github.com/Chala-prog/quicknotes-system-design)
+8. [Data Analytics Projects (three-project PDF)](https://chala-prog.github.io/plp-da-career-pack/02_cv/cv_data_analytics_projects.pdf)
 
 ## Skills to prioritize
 
 Pin these three first: **Python · SQL · Data Analysis**. Other relevant skills: pandas, Data Cleaning, Exploratory Data Analysis, Statistics, Data Visualisation, Microsoft Excel, Looker Studio, Git/GitHub, PostgreSQL, REST APIs.
 
-## Before publishing
+## Before updating LinkedIn
 
-- Replace any statement above that does not match your own contribution.
-- Check that the dashboard links open while signed out or in a private browser.
-- Do not add a portfolio website URL until the site is published and accessible.
-- Keep the QuickNotes project labelled as a design exercise; do not imply it is a deployed service.
+- Confirm each project is your work and that the metrics and contribution descriptions are accurate.
+- Check the portfolio, PDF and dashboard links while signed out or in a private browser.
+- Add the portfolio URL to Featured; update existing Project entries rather than creating duplicates.
+- Keep QuickNotes labelled as a design exercise; do not imply it is a deployed service.
