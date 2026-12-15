@@ -1,45 +1,68 @@
-# Task 3a - LinkedIn profile updates
+# LinkedIn profile and project copy (portfolio website not live yet)
 
-## 1. Headline (max 220 characters; pick one)
-1. **Junior Data Analyst | Python · SQL · pandas · Data Visualisation** *(the brief's example; clear and keyword-rich)*
-2. **Junior Data Analyst | Python · SQL · pandas · RFM Segmentation · Looker Studio | Turning retail data into decisions**
-3. **Aspiring Data Analyst | SQL · Python · Looker Studio | Analysed 1.07M retail transactions to find 344 at-risk high-value customers**
+**Current situation (15 Dec 2026):** There is no separate personal portfolio website to link yet. Use the public GitHub profile and the individual project repositories as the portfolio hub. The LinkedIn headline and post have prior evidence, but the Projects section is being refreshed; paste and verify the entries below yourself.
 
-Recruiters search by keyword, so keep the tools in the first 100 characters. Recommended: option 2.
+## Headline
 
-## 2. About section (paste; ~1,100 characters)
-I turn messy transaction data into decisions people can act on.
+**Junior Data Analyst | Python ? SQL ? pandas ? Data Visualisation | Turning data into clear business decisions**
 
-In my capstone I analysed 1.07 million retail transactions to answer a stakeholder's question: where should the next promotion go? I cleaned and reconciled the data (Python, pandas), answered ten business questions in SQL, segmented 5,851 customers with RFM scoring, and tested whether reported growth was real (it wasn't: +1.5%, p = 0.65). The finding that mattered: 25% of customers generate 70% of spend, and 344 high-value customers had gone quiet. I recommended a targeted win-back campaign, built a Looker Studio dashboard and an Excel summary, and kept everything reproducible and privacy-safe.
+## About
 
-What I bring: careful data cleaning, clear SQL, honest statistics, and communication a non-technical manager can follow.
+I?m a junior data analyst who turns messy data into clear, practical answers for business questions.
 
-I have also analysed student-performance data to find who is at risk and why, built a one-page board report and dashboard for a retailer, and designed the database and API for a notes service built for 1M users.
+For my retail and e-commerce capstone, I analysed 1.07 million transaction lines using Python, pandas and SQL. I reconciled the data, segmented 5,851 customers, and found that 25% of customers generated 70% of spend. I also identified 344 high-value customers whose annual spend had fallen from ?951k to ?179k. Revenue was up 1.5% year on year, but the change was not statistically significant (p = 0.65), so I recommended a targeted win-back campaign with a hold-out group rather than claiming growth or proposing a blanket discount.
 
-Tools: Python (pandas, NumPy, SciPy, Matplotlib) · SQL (SQLite, PostgreSQL) · Looker Studio · Excel · Git/GitHub
+I?ve also analysed student performance to identify factors associated with outcomes, built a one-page retail board report, and created a system-design exercise for a notes service. The QuickNotes project is a design/API-client demonstration, not a deployed production service; its JSONPlaceholder demo does not persist created notes.
 
-Open to junior data analyst roles. Portfolio: github.com/Chala-prog
+My approach is to frame the business question first, document data-quality decisions, state limitations clearly, and make results traceable to the analysis.
 
-## 3. Featured section (add these 3 items)
-1. Capstone repo: https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma
-2. Capstone dashboard: https://datastudio.google.com/s/qc5gYRzlBsY
-3. Student EDA & Board Report: https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report
-4. Duka Electronics dashboard (A4): https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd
-5. QuickNotes System Design: https://github.com/Chala-prog/quicknotes-system-design
-6. The LinkedIn post (once published)
+**Tools:** Python (pandas, NumPy, SciPy, Matplotlib) ? SQL (SQLite, PostgreSQL) ? Looker Studio ? Excel ? Git/GitHub
 
-## 4. Projects / Experience entry
-Add three entries under Projects (Add profile section > Recommended > Add projects), pasting the CV bullets for each:
-1. **Retail & E-commerce Performance Capstone** (Power Learn Project) - the three compact capstone bullets. Skills: Python, SQL, pandas, Data Analysis, Looker Studio, Statistics.
-2. **Student EDA & Board Report** - the two A4 bullets. Skills: Exploratory Data Analysis, Data Storytelling, Data Visualization, Hypothesis Testing.
-3. **QuickNotes System Design** - the QuickNotes bullet. Skills: PostgreSQL, Database Design, REST APIs, JavaScript.
+**Portfolio:** My GitHub profile and project repositories are the current portfolio hub; a standalone portfolio website is not live yet. [GitHub profile](https://github.com/Chala-prog) ? [Career pack](https://github.com/Chala-prog/plp-da-career-pack)
 
-## 5. Skills (pin top 3: Python, SQL, Data Analysis)
-Python · SQL · pandas · Data Analysis · Data Visualization · Microsoft Excel · Looker Studio · Statistics · Data Cleaning · Git
+Open to junior data analyst opportunities.
 
-## 6. Settings checklist
-- [ ] Profile photo (clear, plain background) and a banner (use the chart image, cropped)
-- [ ] Custom profile URL: linkedin.com/in/chala-wakshuma-a3b681184 (or shorten it in Edit public profile & URL)
-- [ ] Location set; "Open to work" visible to recruiters only
-- [ ] Contact info lists GitHub link
-- [ ] Ask the mentor/peer from your mock interview for a recommendation or skill endorsement
+## Projects to add on LinkedIn
+
+Add each as a separate LinkedIn **Project** entry. Use the repository URL in the Project URL field.
+
+### Retail & E-commerce Performance Capstone
+**URL:** https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma
+
+Analysed 1.07M transaction lines using Python, pandas and SQL to support a promotion-targeting decision. RFM analysis showed that 25% of 5,851 customers generated 70% of spend and identified 344 high-value customers whose annual spend fell from ?951k to ?179k. Revenue growth was +1.5% and not statistically significant (p = 0.65); recommended a targeted win-back campaign with a hold-out group. Delivered a Looker Studio dashboard and Excel summary. Customer IDs are pseudonymised in the analysis outputs.
+
+**Skills:** Python, SQL, pandas, Customer Segmentation, Data Analysis, Looker Studio, Excel, Statistics
+
+### Student EDA & Duka Board Report
+**URL:** https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report
+
+Analysed a dataset of 1,200 students and found study hours were most strongly associated with scores (r = 0.70). Separately built a one-page board report and Looker Studio dashboard for 1,000 Duka sales orders worth KES 71.8M, highlighting product concentration and branch-level changes while noting small-count limitations.
+
+**Skills:** Exploratory Data Analysis, Python, pandas, SciPy, Data Storytelling, Data Visualisation, Looker Studio
+
+### QuickNotes System Design (design exercise)
+**URL:** https://github.com/Chala-prog/quicknotes-system-design
+
+Designed a PostgreSQL data model, REST API specification and capacity estimate for a notes service. Built a small JavaScript client that demonstrates GET, POST and DELETE requests against JSONPlaceholder; this is a learning/demo client, and created notes are not persisted by that practice API. The 1M-user figure is a design scenario, not a live user base.
+
+**Skills:** PostgreSQL, SQL, Database Design, REST APIs, JavaScript, System Design
+
+## Featured links
+
+1. [GitHub profile / project hub](https://github.com/Chala-prog)
+2. [Retail capstone repository](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma)
+3. [Retail capstone dashboard](https://datastudio.google.com/s/qc5gYRzlBsY)
+4. [Student EDA & Duka Board Report](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report)
+5. [Duka dashboard](https://lookerstudio.google.com/reporting/0ba309f5-233e-4486-8cc6-c673a66defdd)
+6. [QuickNotes design exercise](https://github.com/Chala-prog/quicknotes-system-design)
+
+## Skills to prioritize
+
+Pin these three first: **Python ? SQL ? Data Analysis**. Other relevant skills: pandas, Data Cleaning, Exploratory Data Analysis, Statistics, Data Visualisation, Microsoft Excel, Looker Studio, Git/GitHub, PostgreSQL, REST APIs.
+
+## Before publishing
+
+- Replace any statement above that does not match your own contribution.
+- Check that the dashboard links open while signed out or in a private browser.
+- Do not add a portfolio website URL until the site is published and accessible.
+- Keep the QuickNotes project labelled as a design exercise; do not imply it is a deployed service.
