@@ -8,8 +8,8 @@ A job-search toolkit that turns six weeks of data-analytics work into evidence e
 | Pin | Repository | Headline evidence |
 |---|---|---|
 | 1 | [Retail & E-commerce Performance capstone](https://github.com/Chala-prog/plp-capstone-retail-and-E-commerce-performance-chala-wakshuma) | 1.07M transactions; 25% of customers = 70% of spend; 344 lapsed high-value customers |
-| 2 | [QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design) | PostgreSQL schema, REST API spec and load estimate for 1M users |
-| 3 | [Student EDA & Board Report (A4)](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report) | 1,200 students; study hours r = 0.70; one-page board report; Looker Studio dashboard |
+| 2 | [Student EDA & Board Report (A4)](https://github.com/Chala-prog/plp-da-a4-student-eda-and-board-report) | 1,200 students; study hours r = 0.70; one-page board report; Looker Studio dashboard |
+| 3 | [QuickNotes System Design](https://github.com/Chala-prog/quicknotes-system-design) | PostgreSQL schema, REST API spec and load estimate for 1M users |
 
 ## Senior analyst insight: what hiring managers look for, and where to find the evidence
 
