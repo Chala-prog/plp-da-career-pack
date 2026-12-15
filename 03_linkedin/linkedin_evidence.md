@@ -1,6 +1,6 @@
 # LinkedIn evidence (Task 3): headline updated and post published
 
-**Status: completed on 14 Dec 2026.** The headline and About section were updated, and the capstone post was published with the chart image.
+**Evidence snapshot: 14 Dec 2026.** The headline and About section were updated, and the capstone post was published with the chart image. On 15 Dec 2026, Chala reported that he is refreshing the LinkedIn Projects entries; the current live Projects section has not been re-verified. Use [`linkedin_profile_updates.md`](linkedin_profile_updates.md) for paste-ready project descriptions. A standalone portfolio website is not live yet; use the public GitHub profile and repositories as the current portfolio hub.
 
 **Live post:** [Open the post on LinkedIn](https://www.linkedin.com/posts/chala-wakshuma-a3b681184_dataanalytics-python-sql-activity-7538159076271181824-ArLV)
 **LinkedIn profile:** [linkedin.com/in/chala-wakshuma-a3b681184](https://www.linkedin.com/in/chala-wakshuma-a3b681184)
