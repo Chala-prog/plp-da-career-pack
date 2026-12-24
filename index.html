@@ -19,6 +19,11 @@
     .giscus-wrap{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
     .copy-status{min-height:1.5em;margin:8px 0;color:var(--muted)}
     @media(prefers-reduced-motion:reduce){.reading-progress{transition:none}}
+  
+    .reader-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+    .reader-stat{display:flex;align-items:center;gap:6px;padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.72);font-size:.92rem;color:var(--muted)}
+    .reader-stat strong{color:var(--ink)}
+    .reader-stats .stats-status{flex-basis:100%;margin:0}
   </style>
 </head>
 <body>
@@ -36,6 +41,12 @@
         <h1>Turning messy data into clear decisions.</h1>
         <p class="lede">I analyse data, check what the evidence can support, and communicate findings so a stakeholder can decide what to do next. Explore selected work in retail analytics, student outcomes and system design.</p>
         <div class="actions"><a class="button" href="#projects">Explore projects</a><a class="button secondary" href="https://www.linkedin.com/in/chala-wakshuma-a3b681184">Connect on LinkedIn</a><a class="button secondary" href="02_cv/cv_data_analytics_projects.pdf">Data Analytics Projects</a></div>
+        <div class="reader-stats" aria-label="Reading information and portfolio activity">
+          <div class="reader-stat">Estimated reading time: <strong id="reading-time">calculating...</strong></div>
+          <div class="reader-stat">Page views: <strong id="portfolio-views">Loading...</strong></div>
+          <div class="reader-stat">Completed reads (90% scroll): <strong id="portfolio-reads">Loading...</strong></div>
+          <p id="analytics-status" class="small stats-status" role="status" aria-live="polite"></p>
+        </div>
       </div>
     </section>
 
@@ -82,11 +93,8 @@
 
     <section class="section" id="engage">
       <div class="wrap panel engagement">
-        <div class="eyebrow">Read &amp; share</div>
-        <h2>Stay connected</h2>
-        <p class="small">Estimated reading time: <strong id="reading-time">calculating...</strong>. The bar at the top tracks your reading progress.</p>
-        <p class="small engagement-counts"><strong>Page views:</strong> <span id="portfolio-views">Loading...</span> &middot; <strong>Completed reads (90% scroll):</strong> <span id="portfolio-reads">Loading...</span></p>
-        <p id="analytics-status" class="small" role="status" aria-live="polite"></p>
+        <div class="eyebrow">Join the conversation</div>
+        <h2>Comments &amp; reactions</h2>
         <div class="actions" aria-label="Portfolio actions">
           <a class="button" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchala-prog.github.io%2Fplp-da-career-pack%2F" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
           <button class="button secondary" id="copy-portfolio-link" type="button">Copy portfolio link</button>
@@ -94,7 +102,7 @@
         </div>
         <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
         <div class="giscus-wrap">
-          <h3>Comments &amp; reactions</h3>
+          <h3>Leave a comment or reaction</h3>
           <p class="small">Share a question or reaction. Comments are public and use GitHub Discussions.</p>
           <div class="giscus"></div>
         </div>
