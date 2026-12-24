@@ -85,6 +85,8 @@
         <div class="eyebrow">Read &amp; share</div>
         <h2>Stay connected</h2>
         <p class="small">Estimated reading time: <strong id="reading-time">calculating...</strong>. The bar at the top tracks your reading progress.</p>
+        <p class="small engagement-counts"><strong>Page views:</strong> <span id="portfolio-views">Loading...</span> &middot; <strong>Completed reads:</strong> <span id="portfolio-reads">Loading...</span></p>
+        <p id="analytics-status" class="small" role="status" aria-live="polite"></p>
         <div class="actions" aria-label="Portfolio actions">
           <a class="button" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchala-prog.github.io%2Fplp-da-career-pack%2F" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
           <button class="button secondary" id="copy-portfolio-link" type="button">Copy portfolio link</button>
@@ -101,14 +103,29 @@
   </main>
   <footer><div class="wrap">&copy; 2026 Chala Wakshuma &middot; Project results are based on the linked repositories; QuickNotes figures describe a design scenario.</div></footer>
 
+  <script data-goatcounter="https://chala-portifolio.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
   <script>
     (() => {
       const progress = document.getElementById('reading-progress');
+      const viewCount = document.getElementById('portfolio-views');
+      const readCount = document.getElementById('portfolio-reads');
+      const analyticsStatus = document.getElementById('analytics-status');
+      const counterBase = 'https://chala-portifolio.goatcounter.com';
+      const readPath = '/portfolio-read-complete';
+      let goatReady = false;
+      let readCompleted = false;
+      let readRecorded = false;
+
       const updateProgress = () => {
         const scrollable = document.documentElement.scrollHeight - window.innerHeight;
         const percent = scrollable > 0 ? Math.min(100, Math.round(window.scrollY / scrollable * 100)) : 100;
         progress.style.width = percent + '%';
         progress.setAttribute('aria-valuenow', String(percent));
+        if (percent >= 90) {
+          readCompleted = true;
+          recordCompletedRead();
+        }
       };
       updateProgress();
       window.addEventListener('scroll', updateProgress, { passive: true });
@@ -116,6 +133,65 @@
 
       const words = (document.querySelector('main').innerText.match(/\S+/g) || []).length;
       document.getElementById('reading-time').textContent = Math.max(1, Math.ceil(words / 200)) + ' min';
+
+      async function fetchCount(path) {
+        const url = counterBase + '/counter/' + encodeURIComponent(path) + '.json';
+        const response = await fetch(url, { cache: 'no-store' });
+        if (response.status === 403) throw new Error('public-counter setting disabled');
+        if (response.status !== 200 && response.status !== 404) throw new Error('Counter request failed (' + response.status + ')');
+        const data = await response.json();
+        if (typeof data.count !== 'string') throw new Error('Counter response did not include a count');
+        return data.count;
+      }
+
+      async function refreshCounts() {
+        try {
+          const counts = await Promise.all([
+            fetchCount('/plp-da-career-pack/'),
+            fetchCount(readPath)
+          ]);
+          viewCount.textContent = counts[0];
+          readCount.textContent = counts[1];
+          analyticsStatus.textContent = 'Counts may take up to four hours to refresh.';
+        } catch (error) {
+          viewCount.textContent = 'Unavailable';
+          readCount.textContent = 'Unavailable';
+          analyticsStatus.textContent = error.message === 'public-counter setting disabled'
+            ? 'To show totals, enable ?Allow adding visitor counts on your website? in GoatCounter settings.'
+            : 'Could not load totals from GoatCounter. Please try again later.';
+          console.error('Portfolio analytics counts could not be loaded:', error);
+        }
+      }
+
+      function recordCompletedRead() {
+        if (!goatReady || !readCompleted || readRecorded) return;
+        readRecorded = true;
+        window.goatcounter.count({
+          path: readPath,
+          title: 'Portfolio read completed',
+          event: true
+        });
+        setTimeout(refreshCounts, 1500);
+      }
+
+      let waitAttempts = 0;
+      function waitForGoatCounter() {
+        if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+          goatReady = true;
+          recordCompletedRead();
+          setTimeout(refreshCounts, 1500);
+          setTimeout(refreshCounts, 6000);
+          return;
+        }
+        if (waitAttempts++ < 100) {
+          setTimeout(waitForGoatCounter, 100);
+          return;
+        }
+        viewCount.textContent = 'Unavailable';
+        readCount.textContent = 'Unavailable';
+        analyticsStatus.textContent = 'GoatCounter did not load. Check your connection or privacy/ad-blocking settings.';
+      }
+      waitForGoatCounter();
 
       const copyButton = document.getElementById('copy-portfolio-link');
       const copyStatus = document.getElementById('copy-status');
