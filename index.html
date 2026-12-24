@@ -85,7 +85,7 @@
         <div class="eyebrow">Read &amp; share</div>
         <h2>Stay connected</h2>
         <p class="small">Estimated reading time: <strong id="reading-time">calculating...</strong>. The bar at the top tracks your reading progress.</p>
-        <p class="small engagement-counts"><strong>Page views:</strong> <span id="portfolio-views">Loading...</span> &middot; <strong>Completed reads:</strong> <span id="portfolio-reads">Loading...</span></p>
+        <p class="small engagement-counts"><strong>Page views:</strong> <span id="portfolio-views">Loading...</span> &middot; <strong>Completed reads (90% scroll):</strong> <span id="portfolio-reads">Loading...</span></p>
         <p id="analytics-status" class="small" role="status" aria-live="polite"></p>
         <div class="actions" aria-label="Portfolio actions">
           <a class="button" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fchala-prog.github.io%2Fplp-da-career-pack%2F" target="_blank" rel="noopener noreferrer">Share on LinkedIn</a>
@@ -158,7 +158,7 @@
           readCount.textContent = 'Unavailable';
           analyticsStatus.textContent = error.message === 'public-counter setting disabled'
             ? 'To show totals, enable ?Allow adding visitor counts on your website? in GoatCounter settings.'
-            : 'Could not load totals from GoatCounter. Please try again later.';
+            : 'To show totals, enable ?Allow adding visitor counts on your website? in GoatCounter Settings ? Main. If already enabled, an ad blocker or network setting may be blocking the counters.';
           console.error('Portfolio analytics counts could not be loaded:', error);
         }
       }
